@@ -5,3 +5,4 @@ lexibank-analysed
 *.egg-info
 build
 __pycache__
+weights

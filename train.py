@@ -1,5 +1,5 @@
 import torch
-import json
+import numpy as np
 from soundvectors import SoundVectors
 from pycldf import Dataset
 from pyclts import CLTS
@@ -8,7 +8,11 @@ from tqdm import tqdm
 
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-IGNORE_SEGMENTS = ["+", "∼"]
+# IGNORE_SEGMENTS = ["+", "∼"]
+IGNORE_SEGMENTS = ["~", "∼"]
+BOS = "^"
+EOS = "$"
+SPECIAL_CHARS = ["+", "~", "∼", "^", "$"]  # characters for which no representation should be learned. they should only appear in Y, not in X.
 
 
 class SkipGram(torch.nn.Module):
@@ -88,7 +92,7 @@ class Sound2Vec(object):
         X, Y = [], []
         for sound_id, context in tqdm(zip(target_sounds, context_bow), desc="Generating training data (2)", total=len(target_sounds)):
             sound = self.id2sound.get(sound_id)
-            if not sound:
+            if not sound or sound in SPECIAL_CHARS:
                 continue
             for context_sound_id in context:
                 context_sound = self.id2sound.get(context_sound_id)
@@ -104,6 +108,7 @@ class Sound2Vec(object):
 
     def tokenize_forms(self, forms, freq_threshold=10):
         for form in tqdm(forms, desc="Counting forms"):
+            form = [BOS] + form + [EOS]
             self.sound_counts.update(form)
 
         id = 0
@@ -188,7 +193,7 @@ class Sound2Vec(object):
                 sound: model.embeddings(
                     torch.tensor(self.sv.get_vec(sound), device=self.device).to(torch.float32)
                 ).detach().cpu().tolist()
-                for i, sound in self.id2sound.items() if self.sv.validate(sound)
+                for i, sound in self.id2sound.items() if sound not in SPECIAL_CHARS
             }
             self.embedding_layer = model.embeddings
 
@@ -203,6 +208,4 @@ if __name__ == "__main__":
 
     sound2vec = Sound2Vec(sv)
     sound2vec.train(forms)
-    torch.save(sound2vec.embedding_layer, "embeddings.pt")
-    with open("embeddings.json", "w") as f:
-        json.dump(sound2vec.embeddings, f)
+    np.save("weights/with_special_chars.npy", sound2vec.embedding_layer[0].weight.detach().cpu().numpy())

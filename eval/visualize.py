@@ -67,6 +67,11 @@ def sim_heatmap(embeddings, sounds, name):
 
 if __name__ == "__main__":
     embeddings = SoundEmbeddings()
+    features = list(embeddings.sv.get_vec("a", vectorize=False).keys())
+    matrix = embeddings.weights
+    plot_tsne(matrix, features, "tsne-features.pdf")
+
+    """
     for sample, name in [
             (core_vowels, "corev"),
             (core_consonants, "corec"),
@@ -76,3 +81,4 @@ if __name__ == "__main__":
         sim_heatmap(embeddings, sample, BASE_DIR / f"{name}-heatmap.pdf")
         plot_pca(vecs, sample, BASE_DIR / f"{name}-pca.pdf")
         plot_tsne(vecs, sample, BASE_DIR / f"{name}-tsne.pdf")
+    """
