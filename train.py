@@ -1,9 +1,12 @@
+import random
+
 import torch
 import numpy as np
+import csv
 from soundvectors import SoundVectors
 from pycldf import Dataset
 from pyclts import CLTS
-from collections import Counter
+from collections import Counter, defaultdict
 from tqdm import tqdm
 
 
@@ -198,7 +201,41 @@ class Sound2Vec(object):
             self.embedding_layer = model.embeddings
 
 
-if __name__ == "__main__":
+def sample_random_walks(graph, n=5, walk_length=10, p=1, q=1):
+    walks = []
+
+    for i in range(n):
+        for node, neighbors in tqdm(graph.items(), desc=f"Generating random walks ({i})"):
+            walk =[]
+            for _ in range(walk_length):
+                walk.append(node)
+                neighbor_nodes = list(neighbors.keys())
+                neighbor_counts = np.array(list(neighbors.values()))
+                probs = neighbor_counts / np.sum(neighbor_counts)
+                node = np.random.choice(neighbor_nodes, p=probs)
+                neighbors = graph[node]
+            walks.append(walk)
+
+    return walks
+
+
+def read_graph_data(fp, sep="\t"):
+    graph = defaultdict(lambda: defaultdict(int))
+
+    with open(fp) as f:
+        reader = csv.DictReader(f, delimiter=sep)
+        for row in reader:
+            source = row["Source"]
+            target = row["Target"]
+            weight = int(row["Families"])
+            if weight and source != target:
+                graph[source][target] += weight
+                graph[target][source] += weight
+
+    return graph
+
+
+def train_lexibank_embeddings():
     ds = Dataset.from_metadata("lexibank-analysed/cldf/wordlist-metadata.json")
     forms = []
     for form in tqdm(ds.iter_rows("FormTable"), desc="Collecting forms from Lexibank"):
@@ -209,3 +246,20 @@ if __name__ == "__main__":
     sound2vec = Sound2Vec(sv)
     sound2vec.train(forms)
     np.save("weights/with_special_chars.npy", sound2vec.embedding_layer[0].weight.detach().cpu().numpy())
+
+
+def train_copa_embeddings():
+    sound_corr_graph = read_graph_data("copa/edges.tsv")
+    walks = sample_random_walks(sound_corr_graph, n=25)
+
+    bipa = CLTS().bipa
+    sv = SoundVectors(ts=bipa)
+
+    sound2vec = Sound2Vec(sv)
+    sound2vec.train(walks, freq_threshold=1, window_size=2)
+    np.save("weights/copa.npy", sound2vec.embedding_layer[0].weight.detach().cpu().numpy())
+
+
+if __name__ == "__main__":
+    # train_lexibank_embeddings()
+    train_copa_embeddings()

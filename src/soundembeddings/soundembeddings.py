@@ -5,12 +5,20 @@ from pyclts import CLTS
 
 
 class SoundEmbeddings(object):
-    def __init__(self, clts_repos=None):
+    def __init__(self, clts_repos=None, weights_fp=None):
         bipa = CLTS(clts_repos).bipa
         self.sv = SoundVectors(ts=bipa)
+        self.weights_fp = weights_fp
         self.weights = np.transpose(self._load_weights())
 
     def _load_weights(self):
+        if self.weights_fp is not None:
+            try:
+                with open(self.weights_fp, "rb") as f:
+                    return np.load(f)
+            except FileNotFoundError:
+                print(f"File not found: {self.weights_fp}.\nLoading default weights...")
+
         with resources.files("soundembeddings.data").joinpath("weights.npy").open("rb") as f:
             return np.load(f)
 
