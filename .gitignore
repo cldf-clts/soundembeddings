@@ -6,3 +6,6 @@ lexibank-analysed
 build
 __pycache__
 weights
+.Rproj.user
+.Rhistory
+*.Rproj
