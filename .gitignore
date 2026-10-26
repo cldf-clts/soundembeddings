@@ -10,3 +10,6 @@ weights
 .Rhistory
 *.Rproj
 copa
+figures
+.DS_Store
+synchronic/
