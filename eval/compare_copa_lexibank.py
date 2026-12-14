@@ -158,30 +158,31 @@ def compare_to_reference(sounds, distance_matrices, model_names, reference="feat
 
 
 def plot_heatmap_with_upgma(sounds, dm, restrict_to=None, title=None,
-                            out_path=None, cmap="viridis_r"):
+                            out_path=None, cmap="viridis_r", label_fontsize=7):
     """
-    Plot a UPGMA dendrogram together with a heatmap of the reordered distance matrix.
+    Plot a UPGMA dendrogram (top) with a heatmap of the reordered distance
+    matrix below it. Sound labels are drawn horizontally on the top edge of
+    the heatmap (directly below the dendrogram leaves), each with a tick
+    marking its column/row.
 
     Parameters
     ----------
     sounds : list of str
         Sounds in the order used to build `dm`.
     dm : DistanceMatrix
-        Distance matrix over `sounds`.
+        Distance matrix (with ids) over `sounds`.
     restrict_to : iterable of str, optional
         Only these sounds are displayed (e.g. those covered by the acoustic data).
     title : str, optional
     out_path : str or Path, optional
         If given, the figure is saved there; otherwise it is shown.
+    label_fontsize : int
+        Font size of the tick labels.
     """
-    if restrict_to is not None:
-        keep = set(restrict_to)
-    else:
-        keep = set(sounds)
-    keep = [s for s in keep if s in dm.ids]
+    keep_set = set(restrict_to) if restrict_to is not None else set(dm.ids)
+    keep = [s for s in dm.ids if s in keep_set]  # deterministic order
     if len(keep) < 2:
         raise ValueError("Need at least two sounds to plot.")
-    # labels = [sounds[i] for i in idx]
 
     dm = dm.filter(ids=keep, strict=False)
     D = np.asarray(dm.data).astype(float)
@@ -191,32 +192,40 @@ def plot_heatmap_with_upgma(sounds, dm, restrict_to=None, title=None,
     Z = linkage(squareform(D, checks=False), method="average")  # UPGMA
 
     fig = plt.figure(figsize=(10, 10))
-    gs = GridSpec(2, 3, width_ratios=[0.15, 1, 0.03], height_ratios=[0.15, 1],
-                  wspace=0.02, hspace=0.02)
-    ax_top = fig.add_subplot(gs[0, 1])
-    ax_left = fig.add_subplot(gs[1, 0])
-    ax_heat = fig.add_subplot(gs[1, 1])
-    ax_cbar = fig.add_subplot(gs[1, 2])
+    # middle row is an empty spacer that leaves room for the top tick labels
+    gs = GridSpec(3, 2, width_ratios=[1, 0.03], height_ratios=[0.15, 0.04, 1],
+                  wspace=0.02, hspace=0.0)
+    ax_top = fig.add_subplot(gs[0, 0])
+    ax_spacer = fig.add_subplot(gs[1, 0])
+    ax_heat = fig.add_subplot(gs[2, 0])
+    ax_cbar = fig.add_subplot(gs[2, 1])
+    ax_spacer.axis("off")
 
-    dendrogram(Z, ax=ax_top, orientation="top", no_labels=True, color_threshold=0,
-               above_threshold_color="black")
-    dend = dendrogram(Z, ax=ax_left, orientation="left", no_labels=True,
+    dend = dendrogram(Z, ax=ax_top, orientation="top", no_labels=True,
                       color_threshold=0, above_threshold_color="black")
-    for ax in (ax_top, ax_left):
-        ax.axis("off")
+    ax_top.axis("off")
 
     order = dend["leaves"]
+    n = len(order)
     D_ord = D[np.ix_(order, order)]
-    ordered_labels = [keep[i] for i in order]
+    ordered_labels = [dm.ids[i] for i in order]
 
-    # origin="lower": the left dendrogram draws its first leaf at the bottom
-    im = ax_heat.imshow(D_ord, cmap=cmap, aspect="auto", origin="lower")
-    ticks = np.arange(len(order))
-    ax_heat.set_xticks(ticks)
-    ax_heat.set_xticklabels(ordered_labels, rotation=90, fontsize=7)
-    ax_heat.set_yticks(ticks)
-    ax_heat.set_yticklabels(ordered_labels, fontsize=7)
-    ax_heat.yaxis.tick_right()
+    # scipy places leaf i at x = 10 * i + 5 (axis range 0 .. 10 * n)
+    ax_top.set_xlim(0, 10 * n)
+
+    # heatmap uses the same x-coordinates as the dendrogram so cells line up with leaves
+    im = ax_heat.imshow(D_ord, cmap=cmap, aspect="auto",
+                        extent=(0, 10 * n, n, 0))
+
+    centers_x = 10 * np.arange(n) + 5
+    ax_heat.set_xticks(centers_x)
+    ax_heat.set_xticklabels(ordered_labels, rotation=0, fontsize=label_fontsize)
+    ax_heat.xaxis.tick_top()                      # ticks + labels on top edge
+    ax_heat.tick_params(axis="x", length=3, pad=2)
+
+    ax_heat.set_yticks(np.arange(n) + 0.5)
+    ax_heat.set_yticklabels(ordered_labels, fontsize=label_fontsize)
+    ax_heat.tick_params(axis="y", length=3)
 
     fig.colorbar(im, cax=ax_cbar, label="cosine distance")
     if title:
@@ -281,6 +290,7 @@ if __name__ == "__main__":
     measures = ["acoustic", "diachronic", "synchronic"]
     headers = []
     table = np.zeros(shape=(len(measures), len(embeddings)))
+    validation_dms = []
 
     for i, measure in enumerate(measures):
         validation_vectors = load_validation_data(measure)
@@ -288,10 +298,11 @@ if __name__ == "__main__":
             continue
         validation_sounds = [s for s in validation_vectors.keys() if s in sounds]
         headers.append(f"{measure} ({len(validation_sounds)})")
-        distance_matrices = [distance_matrix(validation_sounds, emb) for emb in embeddings]
+        measure_dms = [distance_matrix(validation_sounds, emb) for emb in embeddings]
         validation_distance_matrix = distance_matrix(validation_sounds, validation_vectors)
+        validation_dms.append(validation_distance_matrix)
         for j, emb in enumerate(embeddings):
-            corr = mantel(validation_distance_matrix, distance_matrices[j])[0]
+            corr = mantel(validation_distance_matrix, measure_dms[j])[0]
             table[i][j] = corr
     print(tabulate(table.transpose(), headers=headers, showindex=models, tablefmt="latex_booktabs", floatfmt=".2f"))
 
@@ -300,7 +311,7 @@ if __name__ == "__main__":
     ###########################################
     acoustic_sounds = [s for s in load_validation_data("acoustic") if s in sounds]
     print(len(acoustic_sounds))
-    for name, dm in zip(models, distance_matrices):
+    for name, dm in zip(models + measures, distance_matrices + validation_dms):
         plot_heatmap_with_upgma(sounds, dm, restrict_to=acoustic_sounds,
-                                title=f"{name} ({len(acoustic_sounds)} sounds)",
+                                title=None,
                                 out_path=f"heatmap_upgma_{name}.pdf")
