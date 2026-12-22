@@ -5,11 +5,10 @@ lexibank-analysed
 *.egg-info
 build
 __pycache__
-weights
 .Rproj.user
 .Rhistory
 *.Rproj
-copa
 figures
 .DS_Store
 synchronic/
+acoustic/

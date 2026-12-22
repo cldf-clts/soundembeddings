@@ -5,7 +5,6 @@ from pathlib import Path
 from itertools import combinations, product
 
 import matplotlib.pyplot as plt
-from matplotlib.gridspec import GridSpec
 from scipy.cluster.hierarchy import linkage, dendrogram
 from scipy.spatial.distance import squareform
 
@@ -22,7 +21,9 @@ from soundembeddings import SoundEmbeddings
 
 BIPA = CLTS().bipa
 EMB_DIR = Path(__file__).parent.parent / "weights"
-INDEX_DIACHRONICA_CLDF_METADATA = Path(__file__).parent.parent.parent / "indexdiachronica" / "cldf" / "cldf-metadata.json"
+EVAL_DATA_DIR = Path(__file__).parent / "data"
+INDEX_DIACHRONICA_CLDF_METADATA = EVAL_DATA_DIR / "indexdiachronica" / "cldf" / "cldf-metadata.json"
+
 
 def normalize_sounds(emb_dict):
     res = {}
@@ -48,7 +49,7 @@ def load_validation_data(method):
         raise ValueError("Validation method must be either `acoustic`, `diachronic`, or `synchronic`.")
     res = {}
     if method == "acoustic":
-        with open("acoustic/similarity_aggregated.csv") as f:
+        with open(EVAL_DATA_DIR / "similarity_aggregated.csv") as f:
             reader = csv.reader(f, delimiter='\t')
             for row in reader:
                 if row[0] == "segment":
@@ -78,7 +79,7 @@ def load_validation_data(method):
     elif method == "synchronic":
         edges = defaultdict(lambda: defaultdict(int))
         sound_to_id = defaultdict(lambda: len(sound_to_id))
-        with open("synchronic/pb_patterns.csv") as f:
+        with open(EVAL_DATA_DIR / "pb_patterns.csv") as f:
             reader = csv.DictReader(f, delimiter="\t")
             for row in reader:
                 input_cell = row["I"]
@@ -158,12 +159,12 @@ def compare_to_reference(sounds, distance_matrices, model_names, reference="feat
 
 
 def plot_heatmap_with_upgma(sounds, dm, restrict_to=None, title=None,
-                            out_path=None, cmap="viridis_r", label_fontsize=7):
+                            out_path=None, cmap="viridis_r", label_fontsize=7,
+                            tree_position="top", heatmap_size=7.0,
+                            tree_size=1.5, branch_scale=1.0):
     """
-    Plot a UPGMA dendrogram (top) with a heatmap of the reordered distance
-    matrix below it. Sound labels are drawn horizontally on the top edge of
-    the heatmap (directly below the dendrogram leaves), each with a tick
-    marking its column/row.
+    Plot a UPGMA dendrogram next to a square heatmap of the reordered
+    distance matrix.
 
     Parameters
     ----------
@@ -178,7 +179,21 @@ def plot_heatmap_with_upgma(sounds, dm, restrict_to=None, title=None,
         If given, the figure is saved there; otherwise it is shown.
     label_fontsize : int
         Font size of the tick labels.
+    tree_position : {"top", "left"}
+        Whether the dendrogram is placed above or to the left of the heatmap.
+    heatmap_size : float
+        Side length of the (square) heatmap in inches.
+    tree_size : float
+        Length of the tree (root to leaves, in inches) at `branch_scale=1`.
+    branch_scale : float
+        Multiplier for the branch lengths. The tree axis is drawn
+        `tree_size * branch_scale` inches long, while the data range stays
+        fixed, so values > 1 lengthen the branches and values < 1 shorten them.
+        The heatmap itself is unaffected, and the figure grows or shrinks.
     """
+    if tree_position not in ("top", "left"):
+        raise ValueError("`tree_position` must be either `top` or `left`.")
+
     keep_set = set(restrict_to) if restrict_to is not None else set(dm.ids)
     keep = [s for s in dm.ids if s in keep_set]  # deterministic order
     if len(keep) < 2:
@@ -191,45 +206,79 @@ def plot_heatmap_with_upgma(sounds, dm, restrict_to=None, title=None,
 
     Z = linkage(squareform(D, checks=False), method="average")  # UPGMA
 
-    fig = plt.figure(figsize=(10, 10))
-    # middle row is an empty spacer that leaves room for the top tick labels
-    gs = GridSpec(3, 2, width_ratios=[1, 0.03], height_ratios=[0.15, 0.04, 1],
-                  wspace=0.02, hspace=0.0)
-    ax_top = fig.add_subplot(gs[0, 0])
-    ax_spacer = fig.add_subplot(gs[1, 0])
-    ax_heat = fig.add_subplot(gs[2, 0])
-    ax_cbar = fig.add_subplot(gs[2, 1])
-    ax_spacer.axis("off")
+    # ---- layout in inches ----
+    H = heatmap_size
+    T = tree_size * branch_scale
+    label_room = 0.45          # space for tick labels between tree and heatmap
+    edge = 0.5                 # space for tick labels on the other edges
+    cbar_w, cbar_pad, right = 0.2, 0.3, 0.9
+    title_room = 0.4 if title else 0.1
 
-    dend = dendrogram(Z, ax=ax_top, orientation="top", no_labels=True,
+    if tree_position == "top":
+        heat_x0, heat_y0 = edge, 0.2
+        tree_x0, tree_y0 = heat_x0, heat_y0 + H + label_room
+        fig_h = tree_y0 + T + title_room
+    else:
+        tree_x0 = 0.2
+        heat_x0 = tree_x0 + T + label_room
+        heat_y0 = 0.2
+        tree_y0 = heat_y0
+        fig_h = heat_y0 + H + edge + title_room
+    cbar_x0 = heat_x0 + H + cbar_pad
+    fig_w = cbar_x0 + cbar_w + right
+
+    def rect(x0, y0, w, h):
+        return [x0 / fig_w, y0 / fig_h, w / fig_w, h / fig_h]
+
+    fig = plt.figure(figsize=(fig_w, fig_h))
+    ax_heat = fig.add_axes(rect(heat_x0, heat_y0, H, H))
+    ax_cbar = fig.add_axes(rect(cbar_x0, heat_y0, cbar_w, H))
+    if tree_position == "top":
+        ax_tree = fig.add_axes(rect(tree_x0, tree_y0, H, T))
+    else:
+        ax_tree = fig.add_axes(rect(tree_x0, tree_y0, T, H))
+
+    dend = dendrogram(Z, ax=ax_tree, orientation=tree_position, no_labels=True,
                       color_threshold=0, above_threshold_color="black")
-    ax_top.axis("off")
+    ax_tree.axis("off")
 
     order = dend["leaves"]
     n = len(order)
     D_ord = D[np.ix_(order, order)]
     ordered_labels = [dm.ids[i] for i in order]
 
-    # scipy places leaf i at x = 10 * i + 5 (axis range 0 .. 10 * n)
-    ax_top.set_xlim(0, 10 * n)
+    # scipy places leaf i at coordinate 10 * i + 5 (axis range 0 .. 10 * n);
+    # the other axis holds the merge heights (fixed data range)
+    max_h = Z[:, 2].max() * 1.02
+    if tree_position == "top":
+        ax_tree.set_xlim(0, 10 * n)
+        ax_tree.set_ylim(0, max_h)
+    else:
+        # leaf 0 at the top, matching the first heatmap row; root on the left
+        ax_tree.set_ylim(10 * n, 0)
+        ax_tree.set_xlim(max_h, 0)
 
-    # heatmap uses the same x-coordinates as the dendrogram so cells line up with leaves
-    im = ax_heat.imshow(D_ord, cmap=cmap, aspect="auto",
-                        extent=(0, 10 * n, n, 0))
+    # same coordinates as the dendrogram so cells line up with leaves;
+    # square axes + aspect="equal" keep the cells square
+    im = ax_heat.imshow(D_ord, cmap=cmap, aspect="equal",
+                        extent=(0, 10 * n, 10 * n, 0))
 
-    centers_x = 10 * np.arange(n) + 5
-    ax_heat.set_xticks(centers_x)
+    centers = 10 * np.arange(n) + 5
+    ax_heat.set_xticks(centers)
     ax_heat.set_xticklabels(ordered_labels, rotation=0, fontsize=label_fontsize)
-    ax_heat.xaxis.tick_top()                      # ticks + labels on top edge
+    ax_heat.xaxis.tick_top()
     ax_heat.tick_params(axis="x", length=3, pad=2)
 
-    ax_heat.set_yticks(np.arange(n) + 0.5)
+    ax_heat.set_yticks(centers)
     ax_heat.set_yticklabels(ordered_labels, fontsize=label_fontsize)
-    ax_heat.tick_params(axis="y", length=3)
+    ax_heat.yaxis.tick_left()
+    ax_heat.tick_params(axis="y", length=3, pad=2)
 
-    fig.colorbar(im, cax=ax_cbar, label="cosine distance")
+    cbar = fig.colorbar(im, cax=ax_cbar)
+    cbar.set_label("cosine distance", fontsize=label_fontsize)
+    cbar.ax.tick_params(labelsize=label_fontsize)
     if title:
-        fig.suptitle(title)
+        fig.suptitle(title, fontsize=label_fontsize)
 
     if out_path is not None:
         fig.savefig(out_path, bbox_inches="tight")
@@ -251,7 +300,7 @@ if __name__ == "__main__":
 
     se1 = SoundEmbeddings(weights_fp=EMB_DIR / "copa.npy")
     embeddings.append({s: se1(s) for s in sounds})
-    se2 = SoundEmbeddings(weights_fp=EMB_DIR / "with_special_chars.npy")
+    se2 = SoundEmbeddings(weights_fp=EMB_DIR / "lexibank.npy")
     embeddings.append({s: se2(s) for s in sounds})
     # feature vectors
     sv = SoundVectors(ts=BIPA)
@@ -313,5 +362,11 @@ if __name__ == "__main__":
     print(len(acoustic_sounds))
     for name, dm in zip(models + measures, distance_matrices + validation_dms):
         plot_heatmap_with_upgma(sounds, dm, restrict_to=acoustic_sounds,
-                                title=None,
-                                out_path=f"heatmap_upgma_{name}.pdf")
+                                title=None, tree_position="left",
+                                out_path=f"heatmap_upgma_left_{name}.pdf")
+
+    selected_sounds = ['ʔ', 'g', 'a', 'b', 'd', 'dz', 'dʒ', 'e', 'f', 'h', 'i', 'j', 'k', 'kʷ', 'l', 'm', 'n', 'ŋ', 'o', 'p', 'r', 's', 't', 'tʃ', 'ts', 'u', 'v', 'w', 'x', 'z']
+    for name, dm in zip(models + measures, distance_matrices + validation_dms):
+        plot_heatmap_with_upgma(sounds, dm, restrict_to=selected_sounds,
+                                title=None, label_fontsize=15, branch_scale=1.2, tree_position="top",
+                                out_path=f"heatmap_upgma_selected_{name}.pdf")

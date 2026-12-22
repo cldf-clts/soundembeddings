@@ -1,0 +1,772 @@
+ID,Name,Macroarea,Latitude,Longitude,Glottocode,ISO639P3code,Ancestor
+protoafroasiatic,Proto-Afro-Asiatic,,,,afro1255,,
+protoomotic,Proto-Omotic,,,,,,protoafroasiatic
+northomotic,North Omotic,,,,gong1255,,protoomotic
+bench,Bench,Africa,7.04682,35.7673,benc1235,bcq,northomotic
+dizin,Dizin,Africa,6.1405,35.5763,dizi1235,mdx,northomotic
+kafa,Kafa,Africa,7.34022,36.1718,kafa1242,kbr,northomotic
+maale,Maale,Africa,5.91975,36.9892,male1284,mdy,northomotic
+shekkacho,Shekkacho,Africa,7.27424,35.3922,shek1244,moy,northomotic
+wolaytta,Wolaytta,Africa,6.32668,37.7537,wola1242,wal,northomotic
+yemsa,Yemsa,Africa,7.79821,37.4412,yems1235,jnj,northomotic
+zaysezergulla,Zayse-Zergulla,Africa,5.83747,37.3409,zays1235,zay,northomotic
+southomotic,South Omotic,,,,sout2845,,
+aari,Aari,Africa,5.95034,36.5721,aari1239,aiw,southomotic
+dime,Dime,Africa,6.20951,36.3329,dime1235,dim,southomotic
+protoerythrean,Proto-Erythrean,,,,,,protoafroasiatic
+protocushitic,Proto-Cushitic,,,,cush1243,,protoerythrean
+protoagaw,Proto-Agaw,,,,cent2193,,
+awngi,Awngi,Africa,10.9819,36.6916,awng1244,awn,protoagaw
+blin,Blin,Africa,15.7833,38.3917,bili1260,byn,protoagaw
+kemantney,Kemantney,Africa,12.8119,37.0542,qima1242,ahg,protoagaw
+xamtanga,Xamtanga,Africa,12.4479,38.8352,xamt1239,xan,protoagaw
+protonortherythrean,Proto-North Erythrean,,,,,,protoerythrean
+protochadic,Proto-Chadic,,,,chad1250,,protonortherythrean
+protoboreafrasian,Proto-Boreafrasian,,,,,,protonortherythrean
+egyptoberber,Egypto-Berber,,,,,,protoboreafrasian
+ancientegyptian,Ancient Egyptian,Africa,28.381735,30.834959,egyp1246,egy,
+coptic,Coptic,Africa,29.472,31.2053,copt1239,cop,ancientegyptian
+protosemitic,Proto-Semitic,,,,semi1276,,protoboreafrasian
+classicalarabic,Classical Arabic,,,,arab1395,,protosemitic
+cypriotarabic,Cypriot Arabic,Eurasia,35.1674,33.0943,cypr1248,acy,classicalarabic
+egyptianarabic,Egyptian Arabic,Africa,31.0,31.0,egyp1253,arz,classicalarabic
+coastalhadhramiarabic,Coastal Hadhrami Arabic,Eurasia,15.4468,48.6524,hadr1236,ayh,classicalarabic
+wadhadhramiarabic,Wādı̄ Hadhrami Arabic,Eurasia,15.4468,48.6524,hadr1236,ayh,classicalarabic
+hassaniyyaarabic,Hassāniyya Arabic,Africa,18.29,-14.11,hass1238,mey,classicalarabic
+iraqiarabic,Iraqi Arabic,Eurasia,31.5339,41.2595,jude1266,yhd,classicalarabic
+easternlibyanarabic,Eastern Libyan Arabic,Africa,,,east2691,,classicalarabic
+westernlibyanarabic,Western Libyan Arabic,Africa,,,trip1239,,classicalarabic
+moroccanarabic,Moroccan Arabic,Africa,32.5,-7.5,moro1292,ary,classicalarabic
+saidiarabic,Sa‘idi Arabic,Africa,25.4132,30.5302,said1239,aec,classicalarabic
+sudanesearabic,Sudanese Arabic,Africa,17.8021,33.3179,suda1236,apd,classicalarabic
+tunisianarabic,Tunisian Arabic,Africa,33.7966,9.56156,tuni1259,aeb,classicalarabic
+biblicalhebrew,Biblical Hebrew,Eurasia,31.7761,35.1725,anci1244,hbo,protosemitic
+modernisraelihebrew,Modern Israeli Hebrew,Eurasia,31.1056,35.0179,hebr1245,heb,biblicalhebrew
+protoalgonquian,Proto-Algonquian,,,,algo1256,,
+kennebecriverabenaki,Kennebec River Abenaki,North America,45.0112,-68.6617,east2544,aaq,protoalgonquian
+stfrancisabenaki,St. Francis Abenaki,North America,46.1381,-72.6511,west2630,abe,protoalgonquian
+protoarapahoatsina,Proto-Arapaho-Atsina,,,,arap1273,,protoalgonquian
+arapaho,Arapaho,North America,43.3879,-108.81,arap1274,arp,protoarapahoatsina
+grosventre,Gros Ventre,North America,48.4834,-108.738,gros1243,ats,protoarapahoatsina
+blackfoot,Blackfoot,North America,49.0669,-113.109,siks1238,bla,protoalgonquian
+cheyenne,Cheyenne,North America,45.5321,-106.659,chey1247,chy,protoalgonquian
+northerneastcree,Northern East Cree,North America,55.1928,-77.7505,nort1552,crl,protoalgonquian
+southerneastcree,Southern East Cree,North America,51.4078,-78.6971,sout2978,crj,protoalgonquian
+plainscree,Plains Cree,North America,51.2437,-110.463,plai1258,crk,protoalgonquian
+swampycree,Swampy Cree,North America,56.0,-95.0,swam1239,csw,protoalgonquian
+woodscree,Woods Cree,North America,57.0,-99.0,wood1236,cwd,protoalgonquian
+munseedelaware,Munsee Delaware,North America,41.11,-74.17,muns1251,umu,protoalgonquian
+menominee,Menominee,North America,44.9794,-88.6395,meno1252,mez,protoalgonquian
+miamiillinois,Miami-Illinois,North America,40.0,-90.0,miam1252,mia,protoalgonquian
+mikmaq,Mi’kmaq,North America,46.0,-64.0,mikm1235,mic,protoalgonquian
+ojibwe,Ojibwe,,,,ojib1241,,protoalgonquian
+piscataway,Piscataway,North America,39.073,-76.803,pisc1239,psy,protoalgonquian
+shawnee,Shawnee,North America,40.0,-83.0,shaw1249,sjw,protoalgonquian
+protoaltaic,Proto-Altaic,,,,,,
+protojaponic,Proto-Japonic,,,,japo1237,,protoaltaic
+earlymiddlejapanese,Early Middle Japanese,,,,,,
+modernjapanese,Modern Japanese,Eurasia,35.0,135.0,nucl1643,jpn,earlymiddlejapanese
+protokorean,Proto-Korean,,,,kore1284,,protoaltaic
+protomongolic,Proto-Mongolic,,,,mong1329,,protoaltaic
+prototungusic,Proto-Tungusic,,,,tung1282,,protoaltaic
+prototurkic,Proto-Turkic,,,,turk1311,,protoaltaic
+protokypchak,Proto-Kypchak,,,,kipc1239,,prototurkic
+kazakh,Kazakh,Eurasia,51.17,71.454,kaza1248,kaz,protokypchak
+kyrgyz,Kyrgyz,Eurasia,42.0,74.0,kirg1245,kir,protokypchak
+sakha,Sakha,Eurasia,61.69744,133.98031,yaku1245,sah,prototurkic
+protovietic,Proto-Vietic,,,,viet1250,,
+muongkhen,Muong Khen,Eurasia,20.7374,105.186,muon1246,mtq,protovietic
+middlevietnamese,Middle Vietnamese,,,,,,protovietic
+hanoivietnamese,Hanoi Vietnamese,Eurasia,,,nort2683,,middlevietnamese
+saigonvietnamese,Saigon Vietnamese,Eurasia,,,sout2687,,middlevietnamese
+protoaustronesian,Proto-Austronesian,,,,aust1307,,
+protomalayopolynesian,Proto-Malayo-Polynesian,,,,mala1545,,protoaustronesian
+protobalisasaksumbawan,Proto-Bali-Sasak-Sumbawan,,,,bali1277,,protomalayopolynesian
+balinese,Balinese,Papunesia,-8.35714,115.075,bali1278,ban,protobalisasaksumbawan
+sasak,Sasak,Papunesia,-8.58349,116.284,sasa1249,sas,protobalisasaksumbawan
+sumbawan,Sumbawan,Papunesia,-8.71919,117.472,sumb1241,smw,protobalisasaksumbawan
+protopolynesian,Proto-Polynesian,,,,poly1242,,
+luangiua,Luangiua,Papunesia,-5.49029,159.701,onto1237,ojv,protopolynesian
+protophilippine,Proto-Philippine,,,,,,protoaustronesian
+bicol,Bicol,,,,biko1240,,protophilippine
+cebuano,Cebuano,Papunesia,8.38799,124.367,cebu1242,ceb,protophilippine
+hiligaynon,Hiligaynon,Papunesia,10.4018,122.974,hili1240,hil,protophilippine
+ibanag,Ibanag,Papunesia,17.4201,121.891,iban1267,ibg,protophilippine
+ifugao,Ifugao,,,,ifug1247,,protophilippine
+ilocano,Ilocano,Papunesia,15.9361,120.993,ilok1237,ilo,protophilippine
+protokalamian,Proto-Kalamian,,,,kala1389,,protophilippine
+agutaynen,Agutaynen,Papunesia,10.5328,119.655,agut1237,agn,protokalamian
+karamiananen,Karamiananen,Papunesia,12.0716,120.094,cala1258,tbk,protokalamian
+kalamiantagbanwa,Kalamian Tagbanwa,Papunesia,12.0716,120.094,cala1258,tbk,protokalamian
+kankanay,Kankanay,,,,kank1245,,protophilippine
+tagalog,Tagalog,Papunesia,14.06,121.747,taga1270,tgl,protophilippine
+waray,Waray,Papunesia,11.4911,125.012,wara1300,war,protophilippine
+protobatak,Proto-Batak,,,,bata1315,,protoaustronesian
+protochamic,Proto-Chamic,,,,cham1330,,protomalayopolynesian
+chamorro,Chamorro,Papunesia,13.438011,144.74474,cham1312,cha,protomalayopolynesian
+protomalayic,Proto-Malayic,,,,mala1538,,protomalayopolynesian
+standardmalay,(Standard) Malay,Eurasia,3.08896,101.699,stan1306,zsm,protomalayic
+protomalayojavanic,Proto-Malayo-Javanic,,,,,,protomalayopolynesian
+javanese,Javanese,Papunesia,-7.001,109.287,java1254,jav,protomalayojavanic
+madurese,Madurese,Papunesia,-7.0,113.0,nucl1460,mad,protomalayopolynesian
+sundanese,Sundanese,Papunesia,-6.89708,107.106,sund1252,sun,protomalayojavanic
+palauan,Palauan,Papunesia,7.34138,134.476678,pala1344,pau,protomalayopolynesian
+protonorthsarawak,Proto-North Sarawak,,,,nort3171,,protomalayopolynesian
+kiput,Kiput,Papunesia,4.16535,114.367,kipu1237,kyi,protonorthsarawak
+protokenyah,Proto-Kenyah,,,,keny1280,,protonorthsarawak
+omalongh,Òma Lóngh,Papunesia,3.25,116.5,umal1238,ulu,protokenyah
+minangkabau,Minangkabau,Papunesia,-0.896,100.44,mina1268,min,protomalayic
+protooceanic,Proto-Oceanic,,,,ocea1241,,protoaustronesian
+hawaiian,Hawai’ian,Papunesia,19.6297,-155.43,hawa1245,haw,protooceanic
+hiw,Hiw,Papunesia,-13.126367,166.584857,hiww1237,hiw,protooceanic
+lemerig,Lemerig,Papunesia,-13.739697,167.420676,leme1238,lrz,protooceanic
+mwotlap,Mwotlap,Papunesia,-13.655015,167.706277,motl1237,mlv,protooceanic
+protonewcaledonia,Proto-New Caledonia,,,,newc1243,,protooceanic
+caaac,Caaàc,Papunesia,-20.4114,164.578,caac1237,msq,protonewcaledonia
+jawe,Jawé,Papunesia,-20.6648,164.676,jawe1237,jaz,protonewcaledonia
+nemipijefwai,Nemi-Pije-Fwai,,,,nmif1235,,protonewcaledonia
+protonorthern,Proto-Northern,,,,nort3325,,protonewcaledonia
+nixumwaknelemwa,Nixumwak-Nêlêmwa,Papunesia,-20.4035,164.193,kuma1276,nee,protonorthern
+nyelayu,Nyelâyu,Papunesia,-19.72,163.66,nyal1254,yly,protonewcaledonia
+pwaamei,Pwaamei,Papunesia,-20.8442,164.77,pwaa1237,pme,protonewcaledonia
+pwapwa,Pwapwâ,Papunesia,-20.8133,164.556,pwap1237,pop,protonewcaledonia
+protoyunaga,Proto-Yunaga,,,,,,protonewcaledonia
+yunaga1,Yunaga 1,Papunesia,-20.5664,164.51,yuag1237,nua,protoyunaga
+yunaga2,Yunaga 2,Papunesia,-20.5664,164.51,yuag1237,nua,protoyunaga
+protoreefssantacruz,Proto-Reefs/Santa Cruz,,,,reef1242,,protooceanic
+aiwoo,Äiwoo,Papunesia,-10.30387,166.32344,ayiw1239,nfl,protoreefssantacruz
+nagu,Nagu,Papunesia,-10.75408,166.01492,nang1262,ngr,protoreefssantacruz
+natugu,Natügu,Papunesia,-10.68038,165.89784,natu1246,ntu,protoreefssantacruz
+sharkbay,Shark Bay,,,,shar1251,,protooceanic
+tolomako,Tolomako,Papunesia,-15.1569,166.772,tolo1255,tlm,protooceanic
+protoutupua,Proto-Utupua,,,,utup1238,,protooceanic
+asuboa,Asuboa,Papunesia,-11.2969,166.499,asum1237,aua,protoutupua
+nebao,Nebao,Papunesia,-11.2958,166.498,amba1266,utp,protoutupua
+tanibili,Tanibili,Papunesia,-11.2975,166.507,tani1255,tbe,protoutupua
+protovanikoro,Proto-Vanikoro,,,,utup1237,,protooceanic
+buma,Buma,Papunesia,-11.6752,166.868,tean1237,tkw,protovanikoro
+tanema,Tanema,Papunesia,-11.68,166.97,tane1237,tnx,protovanikoro
+vano,Vano,Papunesia,-11.6107,166.7984,vano1237,vnk,protovanikoro
+protosouthernvanuatu,Proto-Southern Vanuatu,,,,sout2868,,protooceanic
+anejom,Anejom,Papunesia,-20.1864,169.825,anei1239,aty,protosouthernvanuatu
+protoerromango,Proto-Erromango,,,,erro1239,,protosouthernvanuatu
+sye,Sye,Papunesia,-18.8181,169.166,siee1239,erg,protoerromango
+ura,Ura,Papunesia,-18.6747,169.084,urav1235,uur,protoerromango
+prototanna,Proto-Tanna,,,,tann1242,,protosouthernvanuatu
+kwamera,Kwamera,Papunesia,-19.5954,169.442,kwam1252,tnk,prototanna
+lenakel,Lenakel,Papunesia,-19.4763,169.261,lena1238,tnl,prototanna
+northtanna,North Tanna,Papunesia,-19.3733,169.303,nort2847,tnn,prototanna
+southwesttanna,Southwest Tanna,Papunesia,-19.57953,169.35603,sout2869,nwi,prototanna
+whitesands,Whitesands,Papunesia,-19.5019,169.381,whit1269,tnp,prototanna
+veraa,Vera’a,Papunesia,-13.892528,167.428701,vera1241,vra,protooceanic
+protomicronesian,Proto-Micronesian,,,,micr1243,,
+marshallese,Marshallese,Papunesia,8.72,167.73,mars1254,mah,protomicronesian
+protoongan,Proto-Ongan,,,,jara1244,,protoaustronesian
+jarawa,Jarawa,Eurasia,11.6089,92.658,jara1245,anq,protoongan
+onge,Onge,Eurasia,10.6926,92.4707,onge1236,oon,protoongan
+protopaiwan,Proto-Paiwan,Papunesia,22.3271,120.806,paiw1248,pwn,protoaustronesian
+northernpaiwan,Northern Paiwan,Papunesia,22.3271,120.806,paiw1248,pwn,protopaiwan
+centralpaiwan,Central Paiwan,Papunesia,22.3271,120.806,paiw1248,pwn,protopaiwan
+southernpaiwan,Southern Paiwan,Papunesia,22.3271,120.806,paiw1248,pwn,protopaiwan
+protorukai,Proto-Rukai,Papunesia,22.7738,120.844,ruka1240,dru,protoaustronesian
+budairukai,Budai Rukai,Papunesia,,,buda1252,,protorukai
+prototsouic,Proto-Tsouic,,,,tsou1250,,protoaustronesian
+protonortheastcaucasian,Proto-Northeast Caucasian,,,,nakh1245,,
+protoavarandic,Proto-Avar-Andic,,,,,,protonortheastcaucasian
+akhvakh,Akhvakh,,,,akhv1240,,protoavarandic
+andi,Andi,Eurasia,42.8078,46.2919,andi1255,ani,protoavarandic
+avar,Avar,Eurasia,41.7047,46.558,avar1256,ava,protoavarandic
+dargi,Dargi,,,,darg1242,,protonortheastcaucasian
+khinalug,Khinalug,Eurasia,41.1801,48.0571,khin1240,kjj,protonortheastcaucasian
+lak,Lak,Eurasia,42.1328,47.0809,lakk1252,lbe,protonortheastcaucasian
+protolezgic,Proto-Lezgic,,,,lezg1248,,protonortheastcaucasian
+agul,Agul,Eurasia,41.9242,47.5843,aghu1253,agx,protolezgic
+archi,Archi,Eurasia,42.3239,46.8267,arch1244,aqc,protolezgic
+lezghi,Lezghi,Eurasia,41.5157,47.8951,lezg1247,lez,protolezgic
+rutul,Rutul,Eurasia,41.6187,47.3244,rutu1240,rut,protolezgic
+tabassaran,Tabassaran,Eurasia,42.0198,47.8379,taba1259,tab,protolezgic
+udi,Udi,Eurasia,40.9,47.7236,udii1243,udi,protolezgic
+nakh,Nakh,,,,nakh1246,,protonortheastcaucasian
+prototsezic,Proto-Tsezic,,,,tsez1239,,protonortheastcaucasian
+tsez,Tsez,Eurasia,42.2646,45.8096,dido1241,ddo,prototsezic
+protonorthwestcaucasian,Proto-Northwest Caucasian,,,,abkh1242,,
+protoabazgi,Proto-Abazgi,,,,abkh1243,,protonorthwestcaucasian
+ashkharywaabaza,Ashkharywa Abaza,Eurasia,,,ashk1247,,protoabazgi
+tapantaabaza,Tapanta Abaza,Eurasia,,,tapa1256,,protoabazgi
+ahchypsyabkhaz,Ahchypsy Abkhaz,Eurasia,,,bzyb1238,,protoabazgi
+bzypabkhaz,Bzyp Abkhaz,Eurasia,,,bzyb1238,,protoabazgi
+abzhywaproper,Abzhywa Proper,Eurasia,,,abzh1238,,protoabazgi
+tsabalabzhywa,Tsabal Abzhywa,Eurasia,,,abzh1238,,protoabazgi
+khaltsyssadz,Khaltsys Sadz,Eurasia,43.056218,41.159115,abkh1244,abk,protoabazgi
+tswydzhysadz,Tswydzhy Sadz,Eurasia,43.056218,41.159115,abkh1244,abk,protoabazgi
+protocircassian,Proto-Circassian,,,,circ1239,,protonorthwestcaucasian
+adyghe,Adyghe,Eurasia,44.0,39.33,adyg1241,ady,protocircassian
+abadzekhadyghe,Abadzekh Adyghe,Eurasia,,,abad1240,,adyghe
+bzhedugadyghe,Bzhedug Adyghe,Eurasia,,,bezh1247,,adyghe
+shapsugadyghe,Shapsug Adyghe,Eurasia,,,shap1240,,adyghe
+temirgoyadyghe,Temirgoy Adyghe,Eurasia,,,temi1249,,adyghe
+kabardian,Kabardian,Eurasia,43.5082,43.3918,kaba1278,kbd,protocircassian
+ubykh,Ubykh,Eurasia,43.67,39.67,ubyk1235,uby,protonorthwestcaucasian
+protochumash,Proto-Chumash,,,,chum1262,,
+barbareno,Barbareño,North America,34.462,-119.699,barb1263,boi,protochumash
+cruzeno,Cruzeño,North America,34.0465,-119.864,cruz1243,crz,protochumash
+inseno,Inseño,North America,34.6169,-120.08,ines1240,inz,protochumash
+obispeno,Obispeño,North America,35.2873,-120.669,obis1242,obi,protochumash
+purisimeno,Purisimeño,North America,34.6866,-120.431,puri1259,puy,protochumash
+ventureno,Ventureño,North America,34.1761,-119.035,vent1242,veo,protochumash
+protoelamodravidian,Proto-Elamo-Dravidian,,,,,,
+protodravidian,Proto-Dravidian,,,,drav1251,,protoelamodravidian
+achaemanidelamite,Achaemanid Elamite,Eurasia,31.1833,48.2333,elam1244,elx,protoelamodravidian
+standardtamil,Standard Tamil,Eurasia,10.520219,78.825989,tami1289,tam,
+colloquialtamil,Colloquial Tamil,Eurasia,10.520219,78.825989,tami1289,tam,standardtamil
+protoeskimoaleut,Proto-Eskimo-Aleut,,,,eski1264,,
+protoaleut,Proto-Aleut,,,,aleu1261,,protoeskimoaleut
+protoeskimo,Proto-Eskimo,,,,eski1265,,protoeskimoaleut
+barrowinupiaq,Barrow Iñupiaq,North America,69.582,-143.77,nort2943,esi,protoeskimo
+greenlandicinupiaq,Greenlandic Iñupiaq,North America,69.3761,-52.864,kala1399,kal,protoeskimo
+mackenzieinupiaq,Mackenzie Iñupiaq,North America,64.3486,-96.148,west2618,ikt,protoeskimo
+walesinupiaq,Wales Iñupiaq,North America,64.77955,-161.80666,nort2945,esk,protoeskimo
+kuskokwimyupik,Kuskokwim Yup’ik,North America,60.3062,-161.486,cent2127,esu,protoeskimo
+nunivakyupik,Nunivak Yup’ik,North America,,,nuni1254,,protoeskimo
+siberianyupik,Siberian Yup’ik,Eurasia,63.4308,-170.272,cent2128,ess,protoeskimo
+unaaliqyupik,Unaaliq Yup’ik,North America,,,unal1234,,protoeskimo
+prototablasentani,Proto-Tabla-Sentani,,,,nucl1631,,
+nafri,Nafri,Papunesia,-2.65036,140.727,nafr1241,nxx,prototablasentani
+centralsentani,Central Sentani,Papunesia,,,cent2123,,prototablasentani
+easternsentani,Eastern Sentani,Papunesia,,,east2518,,prototablasentani
+westernsentani,Western Sentani,Papunesia,,,west2602,,prototablasentani
+tabla,Tabla,Papunesia,-2.45368,140.396,tabl1243,tnm,prototablasentani
+protoindoeuropean,Proto-Indo-European,,,,indo1319,,
+ghegalbanian,Gheg Albanian,Eurasia,42.317,21.3837,gheg1238,aln,protoindoeuropean
+toskalbanian,Tosk Albanian,Eurasia,41.0,20.0,tosk1239,als,protoindoeuropean
+commonanatolian,Common Anatolian,,,,anat1257,,protoindoeuropean
+hittite,Hittite,Eurasia,40.0,35.0,hitt1242,hit,commonanatolian
+luwian,Luwian,,,,luvi1235,,commonanatolian
+lycian,Lycian,Eurasia,36.517,29.764,lyci1241,xlc,commonanatolian
+lydian,Lydian,Eurasia,40.287,28.599,lydi1241,xld,commonanatolian
+palaic,Palaic,Eurasia,41.334,33.499,pala1331,plq,commonanatolian
+artsakharmenian,Artsakh Armenian,Eurasia,,,astr1245,,protoindoeuropean
+erevanarmenian,Erevan Armenian,Eurasia,,,erev1240,,protoindoeuropean
+istanbularmenian,Istanbul Armenian,Eurasia,,,cons1241,,protoindoeuropean
+kharpertarmenian,Kharpert Armenian,Eurasia,,,khar1280,,protoindoeuropean
+sebastiaarmenian,Sebastia Armenian,Eurasia,,,seba1246,,protoindoeuropean
+southeastarmenian,Southeast Armenian,Eurasia,40.0,45.0,nucl1235,hye,protoindoeuropean
+southwestarmenian,Southwest Armenian,Eurasia,40.1897,44.4839,homs1234,hyw,protoindoeuropean
+avestan,Avestan,Eurasia,34.217,62.112,aves1237,ave,protoindoeuropean
+protoceltic,Proto-Celtic,,,,celt1248,,protoindoeuropean
+oldirish,Old Irish,Eurasia,53.0,-8.0,oldi1245,sga,protoindoeuropean
+middlewelsh,Middle Welsh,Eurasia,52.582,-4.089,oldw1239,owl,protoceltic
+dacian,Dacian,Eurasia,46.2,23.3,daci1234,xdc,protoindoeuropean
+commongermanic,Common Germanic,,,,germ1287,,protoindoeuropean
+gothic,Gothic,Eurasia,46.9304,29.9786,goth1244,got,commongermanic
+westgermanic,West Germanic,,,,west2793,,commongermanic
+anglofrisian,Anglo-Frisian,,,,angl1264,,westgermanic
+oldenglish,Old English,Eurasia,51.06,-1.31,olde1238,ang,anglofrisian
+kentishmiddleenglish,Kentish Middle English,Eurasia,51.65,-1.11,midd1317,enm,oldenglish
+midlandsmiddleenglish,Midlands Middle English,Eurasia,51.65,-1.11,midd1317,enm,oldenglish
+earlymodernenglish,Early Modern English,Eurasia,53.0,-1.0,stan1293,eng,midlandsmiddleenglish
+americanenglish,American English,Eurasia,,,nort3314,,earlymodernenglish
+australianenglish,Australian English,Eurasia,,,aust1313,,earlymodernenglish
+britishenglish,British English,Eurasia,,,sout3281,,earlymodernenglish
+northernmiddleenglish,Northern Middle English,Eurasia,51.65,-1.11,midd1317,enm,oldenglish
+earlynorthernmiddleenglish,Early Northern Middle English,,,,,,
+scots,Scots,Eurasia,55.886945,-3.710133,scot1243,sco,earlynorthernmiddleenglish
+falkirkscots,Falkirk Scots,Eurasia,,,mids1245,,scots
+southernmiddleenglish,Southern Middle English,Eurasia,51.65,-1.11,midd1317,enm,oldenglish
+middleenglish,Middle English,Eurasia,51.65,-1.11,midd1317,enm,
+yola,Yola,Eurasia,,,yola1237,,middleenglish
+oldfrisian,Old Frisian,Eurasia,53.35,6.8,oldf1241,ofs,anglofrisian
+oldlowfranconian,Old Low Franconian,Eurasia,52.16,5.2,oldd1237,odt,westgermanic
+middledutch,Middle Dutch,Eurasia,51.656,5.34,midd1321,dum,oldlowfranconian
+moderndutch,Modern Dutch,Eurasia,52.0,5.0,dutc1256,nld,middledutch
+polderdutch,Polder Dutch,,,,,,moderndutch
+middlehighgerman,Middle High German,Eurasia,48.254,10.599,midd1343,gmh,
+standardgerman,Standard German,Eurasia,48.649,12.4676,stan1295,deu,middlehighgerman
+oldlowgerman,Old Low German,Eurasia,52.37,9.72,olds1250,osx,westgermanic
+protonorse,Proto-Norse,,,,nort3160,,commongermanic
+oldnorse,Old Norse,Eurasia,63.42,10.38,oldn1244,non,protonorse
+earlyicelandic,Early Icelandic,Eurasia,63.4837,-19.0212,icel1247,isl,oldnorse
+orkneynorn,Orkney Norn,Eurasia,,,oldn1246,nrn,oldnorse
+shetlandnorn,Shetland Norn,Eurasia,,,oldn1246,nrn,oldnorse
+vandalic,Vandalic,Eurasia,,,vand1245,,commongermanic
+aeoliangreek,Aeolian Greek,Eurasia,,,aeol1234,,protoindoeuropean
+atticgreek,Attic Greek,Eurasia,,,atti1240,,protoindoeuropean
+boeotiangreek,Boeotian Greek,Eurasia,,,aeol1234,,protoindoeuropean
+coangreek,Coan Greek,Eurasia,,,dori1248,,protoindoeuropean
+cretangreek,Cretan Greek,Eurasia,,,dori1248,,protoindoeuropean
+doricgreek,Doric Greek,Eurasia,,,dori1248,,protoindoeuropean
+eliangreek,Elian Greek,Eurasia,,,dori1248,,protoindoeuropean
+ionicgreek,Ionic Greek,Eurasia,,,ioni1244,,protoindoeuropean
+laconiangreek,Laconian Greek,Eurasia,,,dori1248,,protoindoeuropean
+mycenaeangreek,Mycenaean Greek,Eurasia,,,myce1242,,protoindoeuropean
+protoindoiranian,Proto-Indo-Iranian,,,,indo1320,,protoindoeuropean
+protoindoaryan,Proto-Indo-Aryan,,,,indo1321,,protoindoiranian
+centralmiddleindoaryan,Central Middle Indo-Aryan,,,,midl1245,,protoindoaryan
+easternmiddleindoaryan,Eastern Middle Indo-Aryan,,,,indo1323,,protoindoaryan
+northwesternmiddleindoaryan,Northwestern Middle Indo-Aryan,,,,indo1324,,protoindoaryan
+westernmiddleindoaryan,Western Middle Indo-Aryan,,,,indo1325,,protoindoaryan
+vedicsanskrit,Vedic Sanskrit,Eurasia,,,vedi1234,vsn,protoindoaryan
+classicalsanskrit,Classical Sanskrit,Eurasia,,,clas1258,cls,vedicsanskrit
+protoslavic,Proto-Slavic,,,,slav1255,,protoindoeuropean
+polish,Polish,Eurasia,51.8439,18.6255,poli1260,pol,protoslavic
+oldrussian,Old Russian,Eurasia,54.813,31.827,oldr1238,orv,protoslavic
+protoitalic,Proto-Italic,,,,ital1284,,protoindoeuropean
+protolatinofalsican,Proto-Latino-Falsican,,,,lati1262,,protoitalic
+latin,Latin,Eurasia,41.9026,12.4502,lati1261,lat,protoindoeuropean
+catalan,Catalan,Eurasia,41.453,1.569,stan1289,cat,latin
+french,French,Eurasia,48.0,2.0,stan1290,fra,latin
+vulgarlatin,Vulgar Latin,Eurasia,,,vulg1234,,
+italian,Italian,Eurasia,43.0464,12.6489,ital1282,ita,vulgarlatin
+portuguese,Portuguese,Eurasia,39.91,-8.1,port1283,por,latin
+oldprovencal,Old Provençal,Eurasia,43.5,0.6,oldp1253,pro,vulgarlatin
+rhaetoromance,Rhaeto-Romance,Eurasia,46.5538,9.92812,roma1326,roh,vulgarlatin
+romanian,Romanian,Eurasia,46.3913,24.2256,roma1327,ron,latin
+sardinian,Sardinian,,,,sard1257,,latin
+spanish,Spanish,Eurasia,40.4414,-1.11788,stan1288,spa,vulgarlatin
+protosibellian,Proto-Sibellian,,,,sabe1249,,protoitalic
+oscan,Oscan,Eurasia,40.98,15.67,osca1245,osc,protosibellian
+umbrian,Umbrian,Eurasia,42.75,13.02,umbr1253,xum,protosibellian
+prototocharian,Proto-Tocharian,,,,tokh1241,,protoindoeuropean
+tochariana,Tocharian A,Eurasia,42.98,89.18,tokh1242,xto,prototocharian
+tocharianb,Tocharian B,Eurasia,41.65,82.9,tokh1243,txb,prototocharian
+prebakairi,Pre-Bakairi,,,,,,
+easternbakairi,Eastern Bakairi,South America,-14.2628,-54.7034,baka1277,bkq,prebakairi
+westernbakairi,Western Bakairi,South America,-14.2628,-54.7034,baka1277,bkq,prebakairi
+protoofaieje,Proto-Ofaié-Jê,,,,nucl1710,,
+protoje,Proto-Jê,,,,,,protoofaieje
+ofaiexavante,Ofaié-Xavante,South America,-22.278,-53.7227,ofay1240,opy,protoofaieje
+prototupari,Proto-Tuparí,,,,tupa1251,,
+makurap,Makuráp,South America,-11.8701,-64.3201,maku1278,mpu,prototupari
+mekens,Mekens,South America,-13.054,-62.0927,saki1248,skf,prototupari
+tupari,Tuparí,South America,-11.8884,-62.2544,tupa1250,tpr,prototupari
+wayoro,Wayoró,South America,-12.6945,-61.3064,wayo1238,wyr,prototupari
+prototupiguarani,Proto-Tupí-Guaraní,,,,tupi1276,,
+akwara,Akwára,South America,-3.59359,-49.8991,toca1235,asu,prototupiguarani
+cocama,Cocama,South America,-4.5,-74.0,coca1259,cod,prototupiguarani
+guajajara,Guajajara,South America,-2.6123,-48.2359,temb1276,tqb,prototupiguarani
+guarani,Guaraní,South America,-26.0188,-52.711,mbya1239,gun,prototupiguarani
+guarayo,Guarayo,South America,-15.8247,-61.6934,guar1292,gyr,prototupiguarani
+kamayura,Kamayurá,South America,-12.2661,-53.4651,kama1373,kay,prototupiguarani
+parintintin,Parintintín,South America,-7.92626,-61.936,tenh1241,pah,prototupiguarani
+siriono,Sirionó,South America,-15.5298,-63.9688,siri1273,srq,prototupiguarani
+classicaltupi,Classical Tupi,South America,-22.807778,-42.106389,tupi1273,tpn,prototupiguarani
+protomonde,Proto-Monde,,,,mond1266,,
+gaviao,Gavião,South America,-10.7235,-61.6752,gavi1246,gvo,protomonde
+protocintalargasuruizoro,Proto-Cinta Larga-Suruí-Zoró,,,,,,protomonde
+cintalarga,Cinta Larga,South America,-10.5879,-60.8312,cint1239,cin,protocintalargasuruizoro
+surui,Suruí,South America,-11.0989,-61.2818,suru1262,sru,protocintalargasuruizoro
+zoro,Zoró,South America,-10.173,-59.456,zoro1244,,protocintalargasuruizoro
+urubu,Urubu,South America,-2.46455,-46.2204,urub1250,urb,prototupiguarani
+protokartvelian,Proto-Kartvelian,,,,kart1248,,
+georgian,Georgian,Eurasia,41.850397,43.78613,nucl1302,kat,protokartvelian
+protokartvellian,Proto-Kartvellian,,,,kart1248,,
+svan,Svan,Eurasia,42.9134,42.5915,svan1243,sva,protokartvellian
+zan,Zan,,,,zann1245,,protokartvelian
+protokhoe,Proto-Khoe,,,,khoe1241,,
+ana,ǁ̬Ana,Africa,-21.8555,22.2003,gana1274,gnk,protokhoe
+ani,ǁAni,Africa,-19.0966,22.9088,anii1246,hnh,protokhoe
+buga,Buga,Africa,,,buga1248,,protokhoe
+kxoe,Kxoe,Africa,-16.59051,22.599835,kxoe1243,xuu,protokhoe
+nama,Nama,Africa,-25.0747,17.9767,nama1264,naq,protokhoe
+naro,Naro,Africa,-22.0939,20.7458,naro1249,nhr,protokhoe
+ora,!Ora,Africa,-30.4207,19.7711,kora1292,kqz,protokhoe
+teti,Teti,Africa,-21.52,26.0238,shua1254,shg,protokhoe
+tsixa,Tsʔixa,Africa,-19.180953,23.998153,tsix1234,,protokhoe
+ui,ǀ̬Ui,Africa,-22.2708,21.9431,gwii1239,gwj,protokhoe
+protokxa,Proto-Kx’a,,,,kxaa1236,,
+hoan,ǂHoan,Africa,-23.93447,24.69828,hoaa1235,huc,protokxa
+northwesternxun,Northwestern !Xun,Africa,-18.2675,18.1864,vase1234,vaj,protokxa
+southeasternxun,Southeastern !Xun,Africa,-19.688,20.7673,juho1239,ktz,protokxa
+protolakesplain,Proto-Lakes Plain,,,,lake1255,,
+protofarwest,Proto-Far West,,,,farw1236,,protolakesplain
+awera,Awera,Papunesia,-2.71886,136.063,awer1241,awr,protofarwest
+saponi,Saponi,Papunesia,-2.385,136.497,sapo1254,spi,protofarwest
+rasawa,Rasawa,Papunesia,-2.37609,136.352,rasa1243,rac,protofarwest
+prototariku,Proto-Tariku,,,,tari1255,,protolakesplain
+protocentraltariku,Proto-Central Tariku,,,,cent2110,,prototariku
+edopi,Edopi,Papunesia,-3.11078,137.387,edop1238,dbf,protocentraltariku
+iau,Iau,Papunesia,-3.14537,137.69,iauu1242,tmu,protocentraltariku
+protoeasttariku,Proto-East Tariku,,,,east2502,,prototariku
+biritai,Biritai,Papunesia,-2.92042,137.68,biri1259,bqq,protoeasttariku
+doutai,Doutai,Papunesia,-3.24832,138.22,dout1240,tds,protoeasttariku
+eritai,Eritai,Papunesia,-2.71182,138.053,erit1239,ert,protoeasttariku
+kai,Kai,Papunesia,-2.94448,138.161,kaiy1239,tcq,protoeasttariku
+obokuitai,Obokuitai,Papunesia,-2.88029,137.924,obok1239,afz,protoeasttariku
+sikaritai,Sikaritai,Papunesia,-2.80285,138.287,sika1263,tty,protoeasttariku
+waritai,Waritai,Papunesia,-3.23021,138.456,wari1264,wbe,protoeasttariku
+protowesttariku,Proto-West Tariku,,,,west2582,,prototariku
+deirate,Deirate,Papunesia,,,deir1239,,protowesttariku
+faia,Faia,Papunesia,,,faia1238,,protowesttariku
+fayu,Fayu,Papunesia,-3.14497,136.867,fayu1238,fau,protowesttariku
+kirikiri,Kirikiri,Papunesia,-3.18494,137.282,kiri1256,kiy,protowesttariku
+sehudate,Sehudate,Papunesia,-3.14497,136.867,fayu1238,fau,protowesttariku
+tause,Tause,Papunesia,-2.8406,136.899,taus1252,tad,protowesttariku
+weirate,Weirate,Papunesia,,,weir1238,,protowesttariku
+protoarawa,Proto-Arawá,,,,araw1282,,
+arawa,Arawá,South America,-5.5,-67.98,arua1263,aru,protoarawa
+banawajamamadi,Banawá-Jamamadi,South America,-7.62223,-66.5662,jama1261,jaa,protoarawa
+hypotheticalarawansubstrate,Hypothetical Arawán Substrate,,,,,,protoarawa
+jarawara,Jarawara,South America,,,jara1276,,protoarawa
+kulinadeni,Kulína-Dení,,,,madi1263,,protoarawa
+sorowaha,Sorowahá,South America,-6.82525,-66.3146,suru1263,swx,protoarawa
+paumari,Paumarí,South America,-5.78403,-64.2803,paum1247,pad,protoarawa
+protolenmichian,Proto-Lenmichian,,,,,,
+protochibchan,Proto-Chibchan,,,,chib1249,,protolenmichian
+arhuaco,Arhuaco,South America,10.7018,-73.6363,arhu1242,arh,protochibchan
+chibcha,Chibcha,South America,6.24999,-74.1666,chib1270,chb,protochibchan
+kogi,Kogi,South America,10.9485,-73.8043,cogu1240,kog,protochibchan
+marocacero,Marocacero,South America,10.9286,-73.4056,mala1522,mbp,protochibchan
+motilon,Motilón,South America,9.08497,-72.9353,bari1297,mot,protochibchan
+tunebo,Tunebo,,,,tune1260,,protochibchan
+protolencan,Proto-Lencan,North America,13.92775,-88.04223,lenc1239,len,protolenmichian
+protomisumalpan,Proto-Misumalpan,,,,misu1242,,protolenmichian
+protopaman,Proto-Paman,,,,pama1251,,
+aritiniti,Aritinŋitiɣ,Australia,-12.96,141.95,arit1239,rrt,protopaman
+awtim,Awŋtim,Australia,-12.544,141.984,awng1245,gwm,protopaman
+liniti,Linŋitiɣ,Australia,-12.771375,141.962,leni1238,lnj,protopaman
+mbiywom,Mbiywom,Australia,-12.89620501,142.2710997,mbiy1238,,protopaman
+mpalican,Mpalican,Australia,,,mpal1238,xpj,protopaman
+urai,Uraði,,,,urad1238,,protopaman
+yinwum,Yinwum,Australia,-12.52068956,142.7036225,yinw1236,yxm,protopaman
+prototacanan,Proto-Tacanan,,,,taca1255,,
+cavinena,Cavineña,South America,-13.3544,-66.6277,cavi1250,cav,prototacanan
+chama,Chama,South America,-11.7268,-67.515,esee1248,ese,prototacanan
+reyesano,Reyesano,South America,-14.8333,-67.0833,reye1240,rey,prototacanan
+tacana,Tacana,South America,-13.39249,-68.04056,taca1256,tna,prototacanan
+protomande,Proto-Mande,,,,mand1469,,
+bobo,Bobo,,,,bobo1253,,protomande
+busa,Busa,Africa,9.91074,4.39929,busa1253,bqp,protomande
+dan,Dan,Africa,7.22812,-8.24535,dann1241,daf,protomande
+guro,Guro,Africa,7.34954,-6.31154,guro1248,goa,protomande
+konovai,Kono-Vai,,,,vaik1238,,protomande
+southwestmande,Southwest Mande,,,,sout2842,,protomande
+mandekan,Mandekan,Africa,12.8165233333,-15.6539466667,mand1436,mnk,protomande
+mano,Mano,Africa,7.04616,-8.86405,mann1248,mev,protomande
+mwa,Mwa,Africa,7.87533,-5.94577,mwan1250,moa,protomande
+san,San,,,,mand1437,,protomande
+sembla,Sembla,Africa,11.1285,-4.58203,seek1238,sos,protomande
+soninka,Soninka,Africa,14.7596,-12.1408,soni1259,snk,protomande
+susu,Susu,Africa,10.4046,-13.3628,susu1250,sus,protomande
+protomayan,Proto-Mayan,,,,maya1287,,
+cholan,Ch’olan,,,,chol1287,,protomayan
+chujean,Chujean,,,,chuj1249,,protomayan
+huastecan,Huastecan,,,,huas1241,,protomayan
+ixilean,Ixilean,,,,ixil1250,,protomayan
+kaqchikeltzutujil,Kaqchikel-Tz’utujil,,,,cakc1244,,protomayan
+corekiche,Core K’iche’,,,,core1251,,protomayan
+mamean,Mamean,,,,mame1240,,protomayan
+qanjobalan,Q’anjob’alan,,,,kanj1262,,protomayan
+tzeltalan,Tzeltalan,,,,tzel1253,,protomayan
+yucatecan,Yucatecan,,,,yuca1252,,protomayan
+protomuskogean,Proto-Muskogean,,,,musk1252,,
+protoeasternmuskogean,Proto-Eastern Muskogean,,,,,,protomuskogean
+alabama,Alabama,North America,30.76738,-94.62848,alab1237,akz,protoeasternmuskogean
+creek,Creek,North America,33.83557,-85.64162,cree1270,mus,protoeasternmuskogean
+hitchiti,Hitchiti,North America,,,hitc1239,,protoeasternmuskogean
+korasati,Korasati,North America,30.4096,-92.709,koas1236,cku,protoeasternmuskogean
+mikasuri,Mikasuri,North America,31.5,-84.0,mika1239,mik,protoeasternmuskogean
+seminole,Seminole,North America,,,semi1265,,protoeasternmuskogean
+protowesternmuskogean,Proto-Western Muskogean,,,,west2614,,protomuskogean
+chickasaw,Chickasaw,North America,34.0,-88.0,chic1270,cic,protowesternmuskogean
+choctaw,Choctaw,North America,32.25,-88.5,choc1276,cho,protowesternmuskogean
+protonadene,Proto-Na-Dene,,,,atha1245,,
+protoathabaskaneyak,Proto-Athabaskan-Eyak,,,,atha1246,,protonadene
+protoathabaskan,Proto-Athabaskan,,,,atha1247,,protoathabaskaneyak
+ahtna,Ahtna,North America,61.7068,-144.889,ahte1237,aht,protoathabaskan
+babine,Babine,North America,55.0997,-126.41,babi1235,bcr,protoathabaskan
+beaver,Beaver,North America,56.7984,-120.352,beav1236,bea,protoathabaskan
+chilcotin,Chilcotin,North America,51.98952,-123.24458,chil1280,clc,protoathabaskan
+chipewyan,Chipewyan,North America,58.98,-104.44,chip1261,chp,protoathabaskan
+dakelh,Dakelh,,,,carr1248,,protoathabaskan
+deghitan,Deg Hit’an,North America,62.0697,-160.044,dege1248,ing,protoathabaskan
+denaina,Dena’ina,North America,60.4712,-150.759,tana1289,tfn,protoathabaskan
+dogrib,Dogrib,North America,63.17,-117.25,dogr1252,dgr,protoathabaskan
+eastergwichin,Easter Gwich’in,North America,67.4307,-142.963,gwic1235,gwi,protoathabaskan
+han,Han,North America,64.5002,-140.352,hann1241,haa,protoathabaskan
+holikachuk,Holikachuk,North America,62.7266,-159.831,holi1241,hoi,protoathabaskan
+hupa,Hupa,North America,41.0982,-123.68,hupa1239,hup,protoathabaskan
+lowerkoyukon,Lower Koyukon,North America,,,lowe1453,,protoathabaskan
+upperkoyukon,Upper Koyukon,North America,,,uppe1474,,protoathabaskan
+upperkuskokwimkolchan,Upper Kuskokwim Kolchan,North America,62.2976,-155.951,uppe1438,kuu,protoathabaskan
+sarcee,Sarcee,North America,50.8822,-114.301,sars1236,srs,protoathabaskan
+sekani,Sekani,North America,57.4421,-125.664,seka1250,sek,protoathabaskan
+protosouthernathabaskan,Proto-Southern Athabaskan,,,,apac1239,,protoathabaskan
+protoeasternsouthernathabaskan,Proto-Eastern Southern Athabaskan,,,,,,protosouthernathabaskan
+kiowaapache,Kiowa Apache,North America,34.9077,-98.2461,kiow1264,apk,protoeasternsouthernathabaskan
+jicarilla,Jicarilla,North America,36.8079,-107.007,jica1244,apj,protoeasternsouthernathabaskan
+lipan,Lipan,North America,29.93117,-98.94286,lipa1241,apl,protoeasternsouthernathabaskan
+protowesternsouthernathabaskan,Proto-Western Southern Athabaskan,,,,west2810,,protosouthernathabaskan
+chiricahua,Chiricahua,North America,33.1291,-105.566,mesc1238,apm,protowesternsouthernathabaskan
+mescalero,Mescalero,North America,33.1291,-105.566,mesc1238,apm,protowesternsouthernathabaskan
+navajo,Navajo,North America,36.33,-109.38,nava1243,nav,protowesternsouthernathabaskan
+sancarlos,San Carlos,North America,33.8574,-110.123,west2615,apw,protowesternsouthernathabaskan
+bearlakeslaveyhare,Bearlake Slavey-Hare,North America,65.186667,-123.421667,bear1241,,protoathabaskan
+hareslaveyhare,Hare Slavey-Hare,North America,65.18,-123.42,hare1244,,protoathabaskan
+mountainslaveyhare,Mountain Slavey-Hare,North America,63.0,-125.75,moun1257,,protoathabaskan
+slaveyslaveyhare,Slavey Slavey-Hare,North America,59.8794,-117.047,sout2959,xsl,protoathabaskan
+tahltankaskatagish,Tahltan-Kaska-Tagish,,,,tahl1238,,protoathabaskan
+kaska,Kaska,North America,61.0,-130.0,kask1239,kkz,tahltankaskatagish
+tagish,Tagish,North America,60.242,-134.799,tagi1240,tgx,tahltankaskatagish
+tanacross,Tanacross,North America,63.4046,-143.338,tana1290,tcb,protoathabaskan
+lowertanana,Lower Tanana,North America,64.8834,-149.451,lowe1425,taa,protoathabaskan
+uppertanana,Upper Tanana,North America,62.6867,-141.37,uppe1437,tau,protoathabaskan
+tsetsaut,Tsetsaut,North America,55.5,-130.08,tset1236,txc,protoathabaskan
+northerntutchone,Northern Tutchone,North America,62.8235,-136.644,nort2941,ttm,protoathabaskan
+southerntutchone,Southern Tutchone,North America,60.7823,-136.573,sout2957,tce,protoathabaskan
+eyak,Eyak,North America,60.4232,-144.762,eyak1241,eya,protoathabaskaneyak
+tlingit,Tlingit,North America,59.4447,-135.29,tlin1245,tli,protonadene
+protopotouakanicbantu,Proto-Potou-Akanic-Bantu,,,,,,volt1241
+protobantu,Proto-Bantu,,,,narr1281,,protopotouakanicbantu
+preprotobantu,Pre-Proto-Bantu,,,,,,
+sebirwa,Sebirwa,Africa,-22.17,28.33,birw1238,brl,protobantu
+tswana,Tswana,Africa,-24.368,24.7587,tswa1253,tsn,protobantu
+protosam,Proto-Sam,,,,,,
+amu,Amu,Africa,,,amuu1238,,protosam
+bajuni,Bajuni,Africa,,,baju1245,,protosam
+mwiini,Mwiini,Africa,1.111787,44.026991,chim1312,,protosam
+siupate,Siu-Pate,Africa,,,siuu1238,,protosam
+lowerpokomo,Lower Pokomo,Africa,-2.31587,40.2897,poko1261,pkb,protosam
+protomanenguba,Proto-Manenguba,,,,,,preprotobantu
+protopotouakanic,Proto-Potou-Akanic,,,,,,protopotouakanicbantu
+protoakanic,Proto-Akanic,,,,akan1251,,protopotouakanic
+akan,Akan,Africa,6.34756,-1.33254,akan1250,aka,protoakanic
+protogbe,Proto-Gbe,,,,gbee1241,,
+aja,Ajá,Africa,7.06634,1.64992,ajab1235,ajg,protogbe
+protoaja,Proto-Ajá,Africa,7.06634,1.64992,ajab1235,ajg,
+hwe,Hwe,Africa,,,hwee1238,,protoaja
+protofon,Proto-Fon,Africa,7.15484,1.66495,fonn1241,fon,protogbe
+protogen,Proto-Gen,Africa,6.25971,1.67727,genn1243,gej,protogbe
+protophlaphera,Proto-Phla-Pherá,,,,,,protogbe
+alada,Alada,Africa,,,alad1239,,protophlaphera
+protovhe,Proto-Vhe,,,,ewei1234,,protogbe
+adangbe,Adángbe,Africa,6.50546,0.727155,adan1248,adq,protovhe
+aveno,Avéno,Africa,,,aven1238,,protovhe
+awalan,Awalan,,,,,,protovhe
+kpando,Kpándo,,,,,,protovhe
+pec,Pecı́,,,,,,protovhe
+twun,Tɔ̣wun,,,,,,protovhe
+wac,Wacı́,,,,,,protovhe
+protonyulnyulan,Proto-Nyulnyulan,,,,nyul1248,,
+bardi,Bardi,Australia,-16.6274,122.906,bard1255,bcj,protonyulnyulan
+protochatino,Proto-Chatino,,,,chat1268,,
+papabucochatino,Papabuco Chatino,,,,,,protochatino
+tataltepecchatino,Tataltepec Chatino,North America,16.2963,-97.5311,tata1258,cta,protochatino
+yaitepecchatino,Yaitepec Chatino,North America,,,yait1239,,protochatino
+zenzontepecchatino,Zenzontepec Chatino,North America,16.52799,-97.45546,zenz1235,czn,protochatino
+protootomanguean,Proto-Oto-Manguean,,,,otom1299,,
+tlapanec,Tlapanec,North America,17.3262,-98.8013,tlac1237,tpl,protootomanguean
+protoutian,Proto-Utian,,,,miwo1274,,
+protocostanoan,Proto-Costanoan,,,,cost1250,,protoutian
+chochenyo,Chochenyo,North America,,,east2548,,protocostanoan
+protomiwok,Proto-Miwok,,,,miwo1275,,protoutian
+protowesternmiwok,Proto-Western Miwok,,,,west2633,,protomiwok
+mutsun,Mutsun,North America,36.84721,-121.44911,muts1243,css,protocostanoan
+rumsen,Rumsen,North America,36.60424,-121.8048,rums1243,,protocostanoan
+protowintuan,Proto-Wintuan,,,,wint1258,,
+nomlaki,Nomlaki,North America,,,noml1242,nol,protowintuan
+patwin,Patwin,North America,39.2143,-122.0094,patw1250,pwi,protowintuan
+southpatwin,South Patwin,North America,,,sout3315,,protowintuan
+wintu,Wintu,North America,39.7176,-122.445,wint1259,wit,protowintuan
+protoyokuts,Proto-Yokuts,,,,yoku1255,,
+generalyokuts,General Yokuts,,,,gene1243,,protoyokuts
+buenavistayokuts,Buena Vista Yokuts,North America,35.22038,-119.23748,buen1244,,generalyokuts
+hometwoli,Hometwoli,North America,,,home1246,,buenavistayokuts
+tulamni,Tulamni,North America,,,tula1254,,buenavistayokuts
+protonimyokuts,Proto-Nim-Yokuts,,,,nimy1236,,buenavistayokuts
+prototulekaweah,Proto-Tule-Kaweah,North America,36.05354,-118.768616,tule1245,,protonimyokuts
+wikchamni,Wikchamni,North America,,,wikc1234,,prototulekaweah
+northernyokuts,Northern Yokuts,North America,36.3167,-119.721,yoku1256,yok,protonimyokuts
+gashowu,Gashowu,North America,,,gash1251,,northernyokuts
+kingsvalleyyokuts,Kings Valley Yokuts,,,,,,northernyokuts
+valleyyokuts,Valley Yokuts,North America,,,vall1251,,
+chukchansi,Chukchansi,North America,,,nort2937,,valleyyokuts
+tachi,Tachi,North America,,,sout2955,,valleyyokuts
+yawelmani,Yawelmani,North America,,,sout2955,,valleyyokuts
+palewyami,Palewyami,North America,35.556742,-119.073757,pale1254,,protoyokuts
+protoquechumaran,Proto-Quechumaran,,,,,,
+ayachuco,Ayachuco,,,,ayac1238,,protoquechumaran
+bolivia,Bolivia,,,,,,protoquechumaran
+cuzco,Cuzco,South America,-14.0853,-71.7663,cusc1236,quz,protoquechumaran
+huaras,Huarás,South America,,,huar1256,,protoquechumaran
+putamayo,Putamayo,South America,1.00313,-76.8606,inga1252,inb,protoquechumaran
+quito,Quito,South America,-0.36205,-78.2587,cald1236,qud,protoquechumaran
+riobamba,Riobamba,South America,-1.36727,-78.8521,chim1302,qug,protoquechumaran
+santiago,Santiago,South America,-27.821,-63.2466,sant1432,qus,protoquechumaran
+tena,Tena,South America,-0.76271,-77.5404,tena1240,quw,protoquechumaran
+protocentralsalish,Proto-Central Salish,,,,cent2129,,
+comox,Comox,North America,49.7233,-124.967,como1259,coo,protocentralsalish
+chilliwackhalkomelem,Chilliwack Halkomelem,North America,,,chil1281,,protocentralsalish
+cowichanhalkomelem,Cowichan Halkomelem,North America,,,cowi1241,,protocentralsalish
+musqueamhalkomelem,Musqueam Halkomelem,North America,,,musq1240,,protocentralsalish
+klallam,Klallam,North America,48.0707,-123.511,clal1241,clm,protocentralsalish
+lushootseed,Lushootseed,,,,lush1251,,protocentralsalish
+nooksack,Nooksack,North America,48.2201,-121.973,nook1247,nok,protocentralsalish
+lumminorthernstraits,Lummi Northern Straits,North America,,,lumm1243,,protocentralsalish
+saanichnorthernstraits,Saanich Northern Straits,North America,,,saan1246,,protocentralsalish
+songishnorthernstraits,Songish Northern Straits,North America,,,song1308,,protocentralsalish
+sookenorthernstraits,Sooke Northern Straits,North America,,,sook1244,,protocentralsalish
+pentlatch,Pentlatch,North America,49.1936,-124.689,pent1242,ptw,protocentralsalish
+sechelt,Sechelt,North America,49.4757,-123.765,sech1246,sec,protocentralsalish
+sqamish,Sqamish,North America,49.3231,-123.014,squa1248,squ,protocentralsalish
+twana,Twana,North America,47.48952,-123.21227,twan1247,twa,protocentralsalish
+protointeriorsalish,Proto-Interior Salish,,,,,,
+columbian,Columbian,North America,48.217,-118.454,colu1241,col,protointeriorsalish
+okanagan,Okanagan,North America,49.2745,-119.294,okan1243,oka,protointeriorsalish
+thompson,Thompson,North America,50.1668,-120.193,thom1243,thp,protointeriorsalish
+shuswap,Shuswap,North America,50.8734,-119.667,shus1248,shs,
+easternshuswap,Eastern Shuswap,North America,,,east2536,,shuswap
+spokanekalispelshuswap,Spokane-Kalispel Shuswap,,,,,,shuswap
+protosinotibetan,Proto-Sino-Tibetan,,,,sino1245,,
+middlechinese,Middle Chinese,Eurasia,34.27,108.9,midd1344,ltc,protosinotibetan
+latemiddlechinese,Late Middle Chinese,,,,,,
+oldmandarin,Old Mandarin,,,,,,latemiddlechinese
+modernpekingese,Modern Pekingese,Eurasia,,,beij1235,,oldmandarin
+sinsukchu,Sin Sukchu,,,,,,
+guanhua,Guānhuà,Eurasia,40.0209,116.228,mand1415,cmn,sinsukchu
+protonaish,Proto-Naish,,,,nais1236,,
+laze,Laze,Eurasia,27.85,101.45,laze1238,,protonaish
+mosuona,Mosuo (Na),Eurasia,27.8,100.9,yong1270,nru,protonaish
+naxi,Naxi,Eurasia,27.5,100.0,naxi1245,nxq,protonaish
+protorgyalrongic,Proto-rGyalrongic,,,,rgya1241,,
+btshanla,bTshan La,,,,,,protorgyalrongic
+choskia,Chos Kia,,,,,,protorgyalrongic
+hanniu,Hanniu,,,,,,protorgyalrongic
+japhug,Japhug,Eurasia,32.1,102.36,japh1234,,protorgyalrongic
+khamto,Kham To,,,,,,protorgyalrongic
+lcogrtse,lCog Rtse,,,,,,protorgyalrongic
+pati,Pati,,,,,,protorgyalrongic
+suomo,Suo Mo,,,,,,protorgyalrongic
+trung,Trung,,,,,,protorgyalrongic
+tsakunao,Tsa Ku Nao,,,,,,protorgyalrongic
+tzuta,Tzu Ta,,,,,,protorgyalrongic
+wassu,Wassu,,,,,,protorgyalrongic
+oldtibetan,Old Tibetan,,,,oldm1245,,
+amdodialects,Amdo dialects,Eurasia,34.5177,100.485,amdo1237,adx,oldtibetan
+protosiouaniroquoian,Proto-Siouan-Iroquoian,,,,,,
+protoiroquoian,Proto-Iroquoian,,,,iroq1247,,protosiouaniroquoian
+cherokee,Cherokee,North America,35.4664,-83.163,cher1273,chr,protoiroquoian
+protonortherniroquoian,Proto-Northern Iroquoian,,,,nort2947,,protoiroquoian
+cayuga,Cayuga,North America,42.41,-76.5969,cayu1261,cay,protonortherniroquoian
+uppercayuga,Upper Cayuga,,,,,,cayuga
+lowercayuga,Lower Cayuga,,,,,,cayuga
+huron,Huron,North America,44.33,-77.5,wyan1247,wya,protonortherniroquoian
+wyandot,Wyandot,North America,44.33,-77.5,wyan1247,wya,huron
+onondaga,Onondaga,North America,42.92,-76.12,onon1246,ono,protonortherniroquoian
+protomohawkoneida,Proto-Mohawk-Oneida,,,,moha1257,,protonortherniroquoian
+mohawk,Mohawk,North America,43.72,-74.66836,moha1258,moh,protomohawkoneida
+oneida,Oneida,North America,43.438742,-75.708106,onei1249,one,protomohawkoneida
+seneca,Seneca,North America,42.56,-77.53,sene1264,see,protonortherniroquoian
+tuscarora,Tuscarora,North America,35.75362,-77.60117,tusc1257,tus,protonortherniroquoian
+westerntuscarora,Western Tuscarora,,,,,,tuscarora
+easterntuscarora,Eastern Tuscarora,,,,,,tuscarora
+protosiouan,Proto-Siouan,,,,siou1252,,protosiouaniroquoian
+catawba,Catawba,North America,34.9685,-80.8857,cata1286,chc,protosiouan
+dakota,Dakota,North America,45.86,-96.58,dako1258,dak,protosiouan
+santeedakota,Santee Dakota,North America,,,dako1259,,dakota
+tetondakota,Teton Dakota,,,,,,dakota
+yanktondakota,Yankton Dakota,North America,,,nako1239,,dakota
+mandan,Mandan,North America,46.83,-101.0,mand1446,mhq,protosiouan
+protociwerewinnebago,Proto-Čiwere-Winnebago,,,,winn1245,,protosiouan
+ciwere,Čiwere,North America,40.0511,-95.5213,iowa1245,iow,protociwerewinnebago
+winnebago,Winnebago,North America,43.5,-88.5,hoch1243,win,protociwerewinnebago
+protocrowhidatsa,Proto-Crow-Hidatsa,,,,miss1252,,protosiouan
+crow,Crow,North America,45.368,-107.874,crow1244,cro,protocrowhidatsa
+hidatsa,Hidatsa,North America,47.33,-102.0,hida1246,hid,protocrowhidatsa
+protodhegiha,Proto-Dhegiha,,,,dheg1241,,protosiouan
+kansa,Kansa,North America,39.0,-94.4,kans1243,ksk,protodhegiha
+omahaponca,Omaha-Ponca,North America,42.0944,-96.5295,omah1247,oma,protodhegiha
+osage,Osage,North America,36.7828,-96.2949,osag1243,osa,protodhegiha
+quapaw,Quapaw,North America,34.15,-92.0,quap1242,qua,protodhegiha
+protoohiovalley,Proto-Ohio-Valley,,,,ohio1234,,protosiouan
+biloxi,Biloxi,North America,31.32,-89.1951,bilo1248,bll,protoohiovalley
+ofo,Ofo,North America,33.45871,-90.76513,ofoo1242,ofo,protoohiovalley
+tutelo,Tutelo,North America,37.67,-78.75,tute1247,tta,protoohiovalley
+prototai,Proto-Tai,,,,daic1237,,
+ahom,Ahom,Eurasia,27.04023,94.32671,ahom1240,aho,prototai
+saek,Saek,Eurasia,17.4558,104.787,saek1240,skb,prototai
+centraltai,Central Tai,,,,,,prototai
+lungchow,Lungchow,Eurasia,20.8965,104.286,nung1283,nut,centraltai
+nung,Nung,Eurasia,20.8965,104.286,nung1283,nut,centraltai
+tay,Tay,Eurasia,21.6448,106.167,tayy1238,tyz,centraltai
+tho,Tho,,,,,,centraltai
+tienpao,T’ien-Pao,Eurasia,18.5562,104.658,taip1250,tpo,centraltai
+northtai,North Tai,Eurasia,,,nort3180,zha,prototai
+dioi,Dioi,Eurasia,24.8484,106.187,bouy1240,pcc,northtai
+poai,Po-Ai,Eurasia,24.8484,106.187,bouy1240,pcc,northtai
+wuming,Wu-Ming,Eurasia,23.1,108.15,yong1276,zyb,northtai
+southwesttai,Southwest Tai,,,,sout3184,,prototai
+lao,Lao,Eurasia,19.0,102.46,laoo1244,lao,southwesttai
+lu,Lü,Eurasia,21.0321,101.282,luuu1242,khb,southwesttai
+shan,Shan,Eurasia,21.5995,98.0342,shan1277,shn,southwesttai
+siamese,Siamese,,,,siam1241,,southwesttai
+blacktai,Black Tai,,,,blac1269,,southwesttai
+whitetai,White Tai,,,,whit1265,,southwesttai
+prototanoan,Proto-Tanoan,,,,kiow1265,,
+jimez,Jimez,North America,35.5994,-106.766,jeme1245,tow,prototanoan
+kiowa,Kiowa,North America,34.9403,-98.9042,kiow1266,kio,prototanoan
+taos,Taos,North America,36.4277,-105.604,nort1550,twf,prototanoan
+tewa,Tewa,,,,tewa1261,,prototanoan
+protototozoquean,Proto-Totozoquean,,,,,,
+protomixezoquean,Proto-Mixe-Zoquean,,,,mixe1284,,protototozoquean
+protototonacan,Proto-Totonacan,,,,toto1251,,protototozoquean
+prototransnewguinea,Proto-Trans New Guinea,,,,nucl1709,,
+apal,Apalɨ,Papunesia,-5.1727,145.023,apal1256,ena,prototransnewguinea
+asmat,Asmat,,,,asma1257,,prototransnewguinea
+binandere,Binandere,Papunesia,-8.37433,147.884,bina1277,bhg,prototransnewguinea
+kaeti,Kaeti,,,,mand1473,,prototransnewguinea
+protogorokan,Proto-Gorokan,,,,goro1272,,
+asaro,Asaro,Papunesia,-5.92188,145.254,dano1240,aso,protogorokan
+northfore,North Fore,Papunesia,,,nort2922,,protogorokan
+southfore,South Fore,Papunesia,,,pamu1239,,protogorokan
+gende,Gende,Papunesia,-5.67528,145.177,gend1249,gaf,protogorokan
+gimi,Gimi,Papunesia,-6.42097,145.214,gimi1243,gim,protogorokan
+hua,Hua,Papunesia,-6.353409,145.339379,huaa1250,,protogorokan
+kamano,Kamano,Papunesia,-6.25829,145.728,kama1370,kbq,protogorokan
+move,Move,Papunesia,-6.358,145.42,move1241,,protogorokan
+siane,Siane,Papunesia,-6.13188,145.247,sian1257,snp,protogorokan
+yagaria,Yagaria,Papunesia,-6.32432,145.388,yaga1260,ygr,protogorokan
+protokainantu,Proto-Kainantu,,,,kain1274,,
+auyana,Auyana,Papunesia,-6.54079,145.76,awiy1238,auy,protokainantu
+awa,Awa,Papunesia,-6.65534,145.714,awap1236,awb,protokainantu
+gadsup,Gadsup,Papunesia,-6.31631,145.997,gads1258,gaj,protokainantu
+usarufa,Usarufa,Papunesia,-6.38898,145.633,usar1243,usa,protokainantu
+kalam,Kalam,Papunesia,-5.25216,144.585,kala1397,kmh,prototransnewguinea
+kate,Kâte,Papunesia,-6.4795,147.757,kate1253,kmg,prototransnewguinea
+kiwai,Kiwai,,,,kiwa1251,,prototransnewguinea
+selepet,Selepet,Papunesia,-6.03532,147.234,sele1250,spl,prototransnewguinea
+telefol,Telefol,Papunesia,-5.07444,141.731,tele1256,tlf,prototransnewguinea
+middlewahgi,Middle Wahgi,Papunesia,-6.11629,144.665,nucl1620,wgi,prototransnewguinea
+protouralic,Proto-Uralic,,,,ural1272,,
+prefinnic,Pre-Finnic,,,,,,protouralic
+protofinnic,Proto-Finnic,,,,finn1317,,prefinnic
+protofinnish,Proto-Finnish,,,,nucl1717,,protofinnic
+standardfinnish,Standard Finnish,Eurasia,64.7628,25.5577,finn1318,fin,protofinnish
+modernstandardfinnish,Modern Standard Finnish,,,,,,standardfinnish
+livonian,Livonian,Eurasia,57.566,22.0262,livv1244,liv,protofinnic
+protoutoaztecan,Proto-Uto-Aztecan,,,,utoa1244,,
+comanche,Comanche,North America,34.0,-101.0,coma1245,com,protoutoaztecan
+hopi,Hopi,North America,35.7653,-110.535,hopi1249,hop,protoutoaztecan
+luiseno,Luiseño,North America,33.3184,-116.939,luis1253,lui,protoutoaztecan
+nahuatl,Nahuatl,,,,azte1234,,protoutoaztecan
+protomonokawaiisu,Proto-Mono-Kawaiisu,,,,,,
+kawaiisu,Kawaiisu,North America,36.0538,-118.679,kawa1283,xaw,protomonokawaiisu
+mono,Mono,North America,37.1935,-119.347,mono1275,mnr,protomonokawaiisu
+tohonooodham,Tohono O’odham,North America,31.7973,-111.995,toho1245,ood,protoutoaztecan
+protovasconic,Proto-Vasconic,,,,,,
+aquitanian,Aquitanian,,,,,,protovasconic
+protobasque,Proto-Basque,,,,,,
+basque,Basque,Eurasia,43.2787,-1.31622,basq1248,eus,protobasque
+protopai,Proto-Pai,,,,,,
+chapai,Chapai,,,,,,protopai
+paipai,Paipai,North America,31.6063,-115.871,paip1241,ppi,protopai
+tipai,Tipai,North America,32.331,-116.604,kumi1248,dih,protopai
+lateprotofinnic,Late Proto-Finnic,,,,,,
+savonian,Savonian,Eurasia,,,savo1254,,lateprotofinnic
+cantonese,Cantonese,Eurasia,23.0118,113.2021,cant1236,,middlechinese
+faroese,Faroese,Eurasia,62.0732,-6.88497,faro1244,fao,oldnorse
+protojapanese,Proto-Japanese,,,,japa1256,,
+oldjapanese,Old Japanese,Eurasia,34.68333,135.8,oldj1239,ojp,protojapanese
+protololoburmese,Proto-Lolo-Burmese,,,,lolo1265,,
+lahu,Lahu,Eurasia,21.2701,100.214,lahu1253,lhu,protololoburmese
+protomaidun,Proto-Maidun,,,,maid1262,,
+nisenian,Nisenian,North America,38.047,-120.393,nise1244,nsz,protomaidun

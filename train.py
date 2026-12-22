@@ -1,5 +1,3 @@
-import random
-
 import torch
 import numpy as np
 import csv
@@ -11,7 +9,6 @@ from tqdm import tqdm
 
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-# IGNORE_SEGMENTS = ["+", "∼"]
 IGNORE_SEGMENTS = ["~", "∼"]
 BOS = "^"
 EOS = "$"
@@ -245,7 +242,7 @@ def train_lexibank_embeddings():
 
     sound2vec = Sound2Vec(sv)
     sound2vec.train(forms)
-    np.save("weights/with_special_chars.npy", sound2vec.embedding_layer[0].weight.detach().cpu().numpy())
+    np.save("weights/lexibank.npy", sound2vec.embedding_layer[0].weight.detach().cpu().numpy())
 
 
 def train_copa_embeddings():
@@ -261,5 +258,5 @@ def train_copa_embeddings():
 
 
 if __name__ == "__main__":
-    # train_lexibank_embeddings()
+    train_lexibank_embeddings()
     train_copa_embeddings()
