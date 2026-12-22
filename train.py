@@ -1,15 +1,20 @@
+import json
+import csv
+from pathlib import Path
+from collections import Counter, defaultdict
+
 import torch
 import numpy as np
-import csv
-import json
-from soundvectors import SoundVectors
 from pycldf import Dataset
 from pyclts import CLTS
-from collections import Counter, defaultdict
 from tqdm import tqdm
+
+from soundvectors import SoundVectors
 
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+CLTS_REPO = Path(__file__).parent / "clts"
+
 IGNORE_SEGMENTS = ["~", "∼"]
 BOS = "^"
 EOS = "$"
@@ -254,7 +259,7 @@ def read_graph_data(fp, sep="\t"):
 def train(data, inductive=True, save_fp=None, **kwargs):
     sv = None
     if inductive:
-        bipa = CLTS().bipa
+        bipa = CLTS(CLTS_REPO).bipa
         sv = SoundVectors(ts=bipa)
 
     sound2vec = Sound2Vec(sv)

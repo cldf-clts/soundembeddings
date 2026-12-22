@@ -54,7 +54,12 @@ eval = [
     "scikit-bio",
     "scikit-learn",
     "scipy",
+    "pyclts",
     "pycldf"
+]
+copa = [
+    "lingrex",
+    "lingpy"
 ]
 
 [project.urls]

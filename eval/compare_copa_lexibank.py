@@ -19,10 +19,13 @@ from pycldf import Dataset
 from soundembeddings import SoundEmbeddings
 
 
-BIPA = CLTS().bipa
-EMB_DIR = Path(__file__).parent.parent / "weights"
+BASE_DIR = Path(__file__).parent.parent
+EMB_DIR = BASE_DIR / "weights"
+CLTS_REPO = BASE_DIR / "clts"
 EVAL_DATA_DIR = Path(__file__).parent / "data"
 INDEX_DIACHRONICA_CLDF_METADATA = EVAL_DATA_DIR / "indexdiachronica" / "cldf" / "cldf-metadata.json"
+
+BIPA = CLTS(CLTS_REPO).bipa
 
 
 def normalize_sounds(emb_dict):
@@ -298,9 +301,9 @@ if __name__ == "__main__":
         embeddings.append(normalize_sounds(json.load(f)))
     sounds = list(embeddings[0].keys())
 
-    se1 = SoundEmbeddings(weights_fp=EMB_DIR / "copa.npy")
+    se1 = SoundEmbeddings(weights_fp=EMB_DIR / "copa.npy", clts_repos=CLTS_REPO)
     embeddings.append({s: se1(s) for s in sounds})
-    se2 = SoundEmbeddings(weights_fp=EMB_DIR / "lexibank.npy")
+    se2 = SoundEmbeddings(weights_fp=EMB_DIR / "lexibank.npy", clts_repos=CLTS_REPO)
     embeddings.append({s: se2(s) for s in sounds})
     # feature vectors
     sv = SoundVectors(ts=BIPA)
@@ -319,19 +322,6 @@ if __name__ == "__main__":
 
     print(tabulate(table, headers=models, showindex=models, tablefmt="latex_booktabs", floatfmt=".2f"))
     print("\n" + 200 * "=" + "\n")
-
-    ##############################################################
-    # sound pairs modeled most differently from the feature model #
-    ##############################################################
-    diffs = compare_to_reference(sounds, distance_matrices, models,
-                                 reference="features", top_k=20)
-    for name, entries in diffs.items():
-        print(f"\nfeatures vs. {name}")
-        print(tabulate(
-            [[" – ".join(e["pair"]), f"{e['z_reference']:.2f}", f"{e['z_model']:.2f}",
-              f"{e['signed_deviation']:+.2f}"] for e in entries],
-            headers=["pair", "z (features)", f"z ({name})", "diff"],
-            tablefmt="latex_booktabs"))
 
     ######################################################
     # evaluate representations against external measures #
@@ -359,7 +349,6 @@ if __name__ == "__main__":
     # heatmap + UPGMA tree on acoustic sounds #
     ###########################################
     acoustic_sounds = [s for s in load_validation_data("acoustic") if s in sounds]
-    print(len(acoustic_sounds))
     for name, dm in zip(models + measures, distance_matrices + validation_dms):
         plot_heatmap_with_upgma(sounds, dm, restrict_to=acoustic_sounds,
                                 title=None, tree_position="left",
