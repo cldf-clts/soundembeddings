@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "soundembeddings"
 version = "0.1.0"
-description = "Distributional representations of sounds from cross-linguistic transcriptions"
+description = "Distributional representations of sounds from cross-linguistic data"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -49,12 +49,16 @@ train = [
     "torch"
 ]
 eval = [
-    "seaborn",
-    "matplotlib"
+    "tabulate",
+    "matplotlib",
+    "scikit-bio",
+    "scikit-learn",
+    "scipy",
+    "pycldf"
 ]
 
 [project.urls]
-Repository = "https://github.com/arubehn/soundembeddings"
+Repository = "https://github.com/cldf-clts/soundembeddings"
 
 [tool.setuptools]
 include-package-data = true
